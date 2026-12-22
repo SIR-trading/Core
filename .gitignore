@@ -1,0 +1,28 @@
+# Compiler files
+cache/
+!out/
+out/*
+!out/SIR.sol/
+!out/Vault.sol/
+!out/SystemControl.sol/
+!out/Oracle.sol/
+!out/APE.sol/
+
+# Ignores broadcast logs
+broadcast
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Node modules
+node_modules/
+
+# Hardhat
+cache
+cache_hardhat
+
+# Others
+Core.code-workspace*
