@@ -1,0 +1,3672 @@
+{
+  "metadata": {
+    "generatedAt": "2025-12-24T22:52:21.463Z",
+    "maxUint16": "65535",
+    "totalAddresses": 173,
+    "lpAllocationPercent": 70,
+    "contributorAllocationPercent": 30,
+    "fixedContributors": {
+      "count": 4,
+      "totalBasisPoints": 1500,
+      "percentOfTotalIssuance": "15%",
+      "source": "megaeth-contributors.json"
+    },
+    "weightedHolders": {
+      "count": 4582,
+      "remainingPercent": "15%"
+    },
+    "tvlWeights": {
+      "sir": 66000,
+      "hyperSir": 10000
+    },
+    "totalTVL": 76000,
+    "treasury": {
+      "ethereum": "0x686748764c5C7Aa06FEc784E60D14b650bF79129",
+      "hyperevm": "0x5f84c79389a4d44A38a3bF81f9B8c1179e615cc8",
+      "megaeth": "0xbFb4D49C01dc40C53372D68d5F979a89811d8d6C"
+    },
+    "sources": {
+      "ethereumSnapshot": "ethereum-snapshot.json",
+      "hyperevmSnapshot": "hyperevm-snapshot.json",
+      "megaethContributors": "megaeth-contributors.json"
+    },
+    "formula": "(eth_percentage * TVL_SIR + hyper_percentage * TVL_HYPERSIR) / TOTAL_TVL"
+  },
+  "allocations": {
+    "0xbFb4D49C01dc40C53372D68d5F979a89811d8d6C": {
+      "allocation": "17476",
+      "allocationPerc": "8.0%",
+      "type": "fixed",
+      "basisPointsOfTotal": 800,
+      "percentOfTotalIssuance": "8%",
+      "percentOfContributorPool": "26.67%"
+    },
+    "0x193AD6d624678b11Bec0C5cFD5723A34725A8433": {
+      "allocation": "10922",
+      "allocationPerc": "5.0%",
+      "type": "fixed",
+      "basisPointsOfTotal": 500,
+      "percentOfTotalIssuance": "5%",
+      "percentOfContributorPool": "16.67%"
+    },
+    "0x7F1CA9Fe9C3728f5c632e5564b2BfF5585BE1748": {
+      "allocation": "5018",
+      "allocationPerc": "2.3%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x7F1CA9Fe9C3728f5c632e5564b2BfF5585BE1748",
+          "percentage": "10.506699139612867038",
+          "totalSIR": "336343663467905245983"
+        },
+        "hyperevm": {
+          "originalAddress": "0x7F1CA9Fe9C3728f5c632e5564b2BfF5585BE1748",
+          "percentage": "8.07609041083319132",
+          "totalSIR": "159097385509176369159"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "10.506699139612867038",
+        "hyperEVMPercentage": "8.07609041083319132",
+        "weightedPercentage": "10.186882201615541285"
+      }
+    },
+    "0x36D11126eBc59cb962AE8ddD3bcD0741b4e337Dc": {
+      "allocation": "2236",
+      "allocationPerc": "1.0%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x36D11126eBc59cb962AE8ddD3bcD0741b4e337Dc",
+          "percentage": "4.666092750196586",
+          "totalSIR": "149372386972144703125"
+        },
+        "hyperevm": {
+          "originalAddress": "0x36D11126eBc59cb962AE8ddD3bcD0741b4e337Dc",
+          "percentage": "3.712229429930144579",
+          "totalSIR": "73130186348566992000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "4.666092750196586",
+        "hyperEVMPercentage": "3.712229429930144579",
+        "weightedPercentage": "4.540584418582580549"
+      }
+    },
+    "0x6186290B28D511bFF971631c916244A9fC539cfE": {
+      "allocation": "2184",
+      "allocationPerc": "1.0%",
+      "type": "fixed",
+      "basisPointsOfTotal": 100,
+      "percentOfTotalIssuance": "1%",
+      "percentOfContributorPool": "3.33%"
+    },
+    "0x0f1b084c7aAf82bB5ad3DE9A1222ecC805b28f85": {
+      "allocation": "2184",
+      "allocationPerc": "1.0%",
+      "type": "fixed",
+      "basisPointsOfTotal": 100,
+      "percentOfTotalIssuance": "1%",
+      "percentOfContributorPool": "3.33%"
+    },
+    "0x81695c4A090caAbE58973e76ce970ccB473cD6e3": {
+      "allocation": "2021",
+      "allocationPerc": "0.93%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x81695c4A090caAbE58973e76ce970ccB473cD6e3",
+          "percentage": "3.70216268350885416",
+          "totalSIR": "118514763122018930631"
+        },
+        "hyperevm": {
+          "originalAddress": "0x81695c4A090caAbE58973e76ce970ccB473cD6e3",
+          "percentage": "6.749301106953936251",
+          "totalSIR": "132959898355048277842"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "3.70216268350885416",
+        "hyperEVMPercentage": "6.749301106953936251",
+        "weightedPercentage": "4.103101949751628119"
+      }
+    },
+    "0xFc3C962FAD2C1cC77f1a0d46e7B8a2De79A21774": {
+      "allocation": "1845",
+      "allocationPerc": "0.84%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xFc3C962FAD2C1cC77f1a0d46e7B8a2De79A21774",
+          "percentage": "3.89715265515535339",
+          "totalSIR": "124756841678910304348"
+        },
+        "hyperevm": {
+          "originalAddress": "0xFc3C962FAD2C1cC77f1a0d46e7B8a2De79A21774",
+          "percentage": "2.748830899582888461",
+          "totalSIR": "54151425638306640000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "3.89715265515535339",
+        "hyperEVMPercentage": "2.748830899582888461",
+        "weightedPercentage": "3.746057687316871162"
+      }
+    },
+    "0xd11f322ad85730Eab11ef61eE9100feE84b63739": {
+      "allocation": "1720",
+      "allocationPerc": "0.79%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xd11f322ad85730Eab11ef61eE9100feE84b63739",
+          "percentage": "3.587839049017678362",
+          "totalSIR": "114854999999959584000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xd11f322ad85730Eab11ef61eE9100feE84b63739",
+          "percentage": "2.864685301412351744",
+          "totalSIR": "56433734465121216000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "3.587839049017678362",
+        "hyperEVMPercentage": "2.864685301412351744",
+        "weightedPercentage": "3.492687240122240649"
+      }
+    },
+    "0x7c578237563AAf26F5c2B28241A30388900C31eC": {
+      "allocation": "1717",
+      "allocationPerc": "0.79%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x7c578237563AAf26F5c2B28241A30388900C31eC",
+          "percentage": "3.85794812711395526",
+          "totalSIR": "123501814347228288615"
+        },
+        "hyperevm": {
+          "originalAddress": "0x7c578237563AAf26F5c2B28241A30388900C31eC",
+          "percentage": "1.031603155340398523",
+          "totalSIR": "20322378347513040000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "3.85794812711395526",
+        "hyperEVMPercentage": "1.031603155340398523",
+        "weightedPercentage": "3.486060630827960952"
+      }
+    },
+    "0x6665E62eF6F6Db29D5F8191fBAC472222C2cc80F": {
+      "allocation": "1181",
+      "allocationPerc": "0.54%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x6665E62eF6F6Db29D5F8191fBAC472222C2cc80F",
+          "percentage": "2.464081972292209828",
+          "totalSIR": "78880945064971248000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x6665E62eF6F6Db29D5F8191fBAC472222C2cc80F",
+          "percentage": "1.967429227189957661",
+          "totalSIR": "38757967072828848000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "2.464081972292209828",
+        "hyperEVMPercentage": "1.967429227189957661",
+        "weightedPercentage": "2.398732926884018753"
+      }
+    },
+    "0x30E14c4b4768F9B5F520a2F6214d2cCc21255fDa": {
+      "allocation": "1171",
+      "allocationPerc": "0.54%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x30E14c4b4768F9B5F520a2F6214d2cCc21255fDa",
+          "percentage": "2.420542651133053134",
+          "totalSIR": "77487151011388399433"
+        },
+        "hyperevm": {
+          "originalAddress": "0x30E14c4b4768F9B5F520a2F6214d2cCc21255fDa",
+          "percentage": "2.098882810692164868",
+          "totalSIR": "41347576696683433665"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "2.420542651133053134",
+        "hyperEVMPercentage": "2.098882810692164868",
+        "weightedPercentage": "2.378218987917146783"
+      }
+    },
+    "0x0e52b591Cbc9AB81c806F303DE8d9a3B0Dc4ea5C": {
+      "allocation": "944",
+      "allocationPerc": "0.43%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0e52b591Cbc9AB81c806F303DE8d9a3B0Dc4ea5C",
+          "percentage": "1.978376665582254198",
+          "totalSIR": "63332398365969798211"
+        },
+        "hyperevm": {
+          "originalAddress": "0x0e52b591Cbc9AB81c806F303DE8d9a3B0Dc4ea5C",
+          "percentage": "1.507498854775525266",
+          "totalSIR": "29697429604198795089"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.978376665582254198",
+        "hyperEVMPercentage": "1.507498854775525266",
+        "weightedPercentage": "1.916419058897158285"
+      }
+    },
+    "0xfdcc69463b0106888D1CA07CE118A64AdF9fe458": {
+      "allocation": "905",
+      "allocationPerc": "0.41%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xfdcc69463b0106888D1CA07CE118A64AdF9fe458",
+          "percentage": "1.888336341586385224",
+          "totalSIR": "60449999999918976000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xfdcc69463b0106888D1CA07CE118A64AdF9fe458",
+          "percentage": "1.507729106001192908",
+          "totalSIR": "29701965507853968000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.888336341586385224",
+        "hyperEVMPercentage": "1.507729106001192908",
+        "weightedPercentage": "1.838256442167280971"
+      }
+    },
+    "0x0ae44FC0e1c6E86e5dE1Ace32057a44BfE85C9EA": {
+      "allocation": "884",
+      "allocationPerc": "0.40%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0ae44FC0e1c6E86e5dE1Ace32057a44BfE85C9EA",
+          "percentage": "1.907767383513118094",
+          "totalSIR": "61072032451766322496"
+        },
+        "hyperevm": {
+          "originalAddress": "0x0ae44FC0e1c6E86e5dE1Ace32057a44BfE85C9EA",
+          "percentage": "1.056272546026291849",
+          "totalSIR": "20808360470120944195"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.907767383513118094",
+        "hyperEVMPercentage": "1.056272546026291849",
+        "weightedPercentage": "1.795728589106956745"
+      }
+    },
+    "0x5000Ff6Cc1864690d947B864B9FB0d603E8d1F1A": {
+      "allocation": "731",
+      "allocationPerc": "0.33%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x5000Ff6Cc1864690d947B864B9FB0d603E8d1F1A",
+          "percentage": "1.660479134541509446",
+          "totalSIR": "53155765459967892412"
+        },
+        "hyperevm": {
+          "originalAddress": "0x5000Ff6Cc1864690d947B864B9FB0d603E8d1F1A",
+          "percentage": "0.329856709331365803",
+          "totalSIR": "6498112004403188554"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.660479134541509446",
+        "hyperEVMPercentage": "0.329856709331365803",
+        "weightedPercentage": "1.485397236487543177"
+      }
+    },
+    "0x83C08b5C096d598b7e51acD6A7E844Bf011e5700": {
+      "allocation": "694",
+      "allocationPerc": "0.32%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x83C08b5C096d598b7e51acD6A7E844Bf011e5700",
+          "percentage": "1.515509808520415484",
+          "totalSIR": "48514963096019696778"
+        },
+        "hyperevm": {
+          "originalAddress": "0x83C08b5C096d598b7e51acD6A7E844Bf011e5700",
+          "percentage": "0.705062377429286454",
+          "totalSIR": "13889589536963952000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.515509808520415484",
+        "hyperEVMPercentage": "0.705062377429286454",
+        "weightedPercentage": "1.408871988640003769"
+      }
+    },
+    "0xC58D3aE892A104D663B01194f2EE325CfB5187f2": {
+      "allocation": "648",
+      "allocationPerc": "0.30%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xC58D3aE892A104D663B01194f2EE325CfB5187f2",
+          "percentage": "1.351663056296212024",
+          "totalSIR": "43269850795941282248"
+        },
+        "hyperevm": {
+          "originalAddress": "0xC58D3aE892A104D663B01194f2EE325CfB5187f2",
+          "percentage": "1.079226029075180316",
+          "totalSIR": "21260539551289824000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.351663056296212024",
+        "hyperEVMPercentage": "1.079226029075180316",
+        "weightedPercentage": "1.315816079030286799"
+      }
+    },
+    "0x26610e89A8B825F23E89e58879cE97D791aD4438": {
+      "allocation": "592",
+      "allocationPerc": "0.27%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x26610e89A8B825F23E89e58879cE97D791aD4438",
+          "percentage": "1.248148102423386846",
+          "totalSIR": "39956098460725932272"
+        },
+        "hyperevm": {
+          "originalAddress": "0x26610e89A8B825F23E89e58879cE97D791aD4438",
+          "percentage": "0.910440087160289803",
+          "totalSIR": "17935489842418080000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.248148102423386846",
+        "hyperEVMPercentage": "0.910440087160289803",
+        "weightedPercentage": "1.203712837257189866"
+      }
+    },
+    "0xe52a4EaeA658AB94437165CacA01a37A64c0f18e": {
+      "allocation": "548",
+      "allocationPerc": "0.25%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xe52a4EaeA658AB94437165CacA01a37A64c0f18e",
+          "percentage": "1.144624531166315966",
+          "totalSIR": "36642070263172830361"
+        },
+        "hyperevm": {
+          "originalAddress": "0xe52a4EaeA658AB94437165CacA01a37A64c0f18e",
+          "percentage": "0.913313980288442202",
+          "totalSIR": "17992104969250800000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.144624531166315966",
+        "hyperEVMPercentage": "0.913313980288442202",
+        "weightedPercentage": "1.114188932366595733"
+      }
+    },
+    "0xE24d295154c2D78A7A860E809D57598E551813Bd": {
+      "allocation": "495",
+      "allocationPerc": "0.23%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xE24d295154c2D78A7A860E809D57598E551813Bd",
+          "percentage": "1.02163807971639098",
+          "totalSIR": "32704990397468251886"
+        },
+        "hyperevm": {
+          "originalAddress": "0xE24d295154c2D78A7A860E809D57598E551813Bd",
+          "percentage": "0.89461041518072896",
+          "totalSIR": "17623648431871491658"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.02163807971639098",
+        "hyperEVMPercentage": "0.89461041518072896",
+        "weightedPercentage": "1.004923913330119661"
+      }
+    },
+    "0xF61DD58087160120c39b3DC312aB201cA8dCdD8f": {
+      "allocation": "479",
+      "allocationPerc": "0.22%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xF61DD58087160120c39b3DC312aB201cA8dCdD8f",
+          "percentage": "1.01906440641790128",
+          "totalSIR": "32622601181380405602"
+        },
+        "hyperevm": {
+          "originalAddress": "0xF61DD58087160120c39b3DC312aB201cA8dCdD8f",
+          "percentage": "0.672959851774554003",
+          "totalSIR": "13257176124026160000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "1.01906440641790128",
+        "hyperEVMPercentage": "0.672959851774554003",
+        "weightedPercentage": "0.97352433343851348"
+      }
+    },
+    "0x79C1134a1dFdF7e0d58E58caFC84a514991372e6": {
+      "allocation": "425",
+      "allocationPerc": "0.19%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x79C1134a1dFdF7e0d58E58caFC84a514991372e6",
+          "percentage": "0.886687212554971099",
+          "totalSIR": "28384901999951328000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x79C1134a1dFdF7e0d58E58caFC84a514991372e6",
+          "percentage": "0.70796927901456963",
+          "totalSIR": "13946854923880704000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.886687212554971099",
+        "hyperEVMPercentage": "0.70796927901456963",
+        "weightedPercentage": "0.863171694983865642"
+      }
+    },
+    "0xFe202706E36F31aFBaf4b4543C2A8bBa4ddB2deE": {
+      "allocation": "405",
+      "allocationPerc": "0.19%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xFe202706E36F31aFBaf4b4543C2A8bBa4ddB2deE",
+          "percentage": "0.845974681029352934",
+          "totalSIR": "27081599999920560000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xFe202706E36F31aFBaf4b4543C2A8bBa4ddB2deE",
+          "percentage": "0.675462639485614512",
+          "totalSIR": "13306480547461056000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.845974681029352934",
+        "hyperEVMPercentage": "0.675462639485614512",
+        "weightedPercentage": "0.823538886089387352"
+      }
+    },
+    "0x18e17dd452Ef58F91E45fD20Eb2F839ac13AA648": {
+      "allocation": "394",
+      "allocationPerc": "0.18%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x18e17dd452Ef58F91E45fD20Eb2F839ac13AA648",
+          "percentage": "0.823600539052909306",
+          "totalSIR": "26365352129936784000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x18e17dd452Ef58F91E45fD20Eb2F839ac13AA648",
+          "percentage": "0.657598160399583924",
+          "totalSIR": "12954553838931600000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.823600539052909306",
+        "hyperEVMPercentage": "0.657598160399583924",
+        "weightedPercentage": "0.801758120809050703"
+      }
+    },
+    "0x8D2a097607da5E2E3d599c72EC50FD0704a4D37f": {
+      "allocation": "388",
+      "allocationPerc": "0.18%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8D2a097607da5E2E3d599c72EC50FD0704a4D37f",
+          "percentage": "0.804298909137521636",
+          "totalSIR": "25747462454942016000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8D2a097607da5E2E3d599c72EC50FD0704a4D37f",
+          "percentage": "0.690320077321107373",
+          "totalSIR": "13599169137452728106"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.804298909137521636",
+        "hyperEVMPercentage": "0.690320077321107373",
+        "weightedPercentage": "0.789301694424835548"
+      }
+    },
+    "0x1A519D7f13F485818bef6dA1c3a08D8Bf4D0a9A4": {
+      "allocation": "357",
+      "allocationPerc": "0.16%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1A519D7f13F485818bef6dA1c3a08D8Bf4D0a9A4",
+          "percentage": "0.7457968407945416",
+          "totalSIR": "23874676366232076264"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1A519D7f13F485818bef6dA1c3a08D8Bf4D0a9A4",
+          "percentage": "0.595476335048126189",
+          "totalSIR": "11730766152848112000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.7457968407945416",
+        "hyperEVMPercentage": "0.595476335048126189",
+        "weightedPercentage": "0.726017826880539572"
+      }
+    },
+    "0x3424cd7D170949636C300e62674a3DFB7706Fc35": {
+      "allocation": "322",
+      "allocationPerc": "0.15%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x3424cd7D170949636C300e62674a3DFB7706Fc35",
+          "percentage": "0.669715173574010262",
+          "totalSIR": "21439126786324486776"
+        },
+        "hyperevm": {
+          "originalAddress": "0x3424cd7D170949636C300e62674a3DFB7706Fc35",
+          "percentage": "0.557901223558810084",
+          "totalSIR": "10990543880181744000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.669715173574010262",
+        "hyperEVMPercentage": "0.557901223558810084",
+        "weightedPercentage": "0.655002811729904975"
+      }
+    },
+    "0x589F8D40370C9B5904f83B9C17815DDdB3eb6af9": {
+      "allocation": "299",
+      "allocationPerc": "0.14%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x589F8D40370C9B5904f83B9C17815DDdB3eb6af9",
+          "percentage": "0.624759749078218776",
+          "totalSIR": "20000000000000000000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x589F8D40370C9B5904f83B9C17815DDdB3eb6af9",
+          "percentage": "0.498835105376937376",
+          "totalSIR": "9826953021626400000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.624759749078218776",
+        "hyperEVMPercentage": "0.498835105376937376",
+        "weightedPercentage": "0.608190717012260697"
+      }
+    },
+    "0xA9aBEe56A0Ee419816698f1721dFFF14e3ECC0Fa": {
+      "allocation": "297",
+      "allocationPerc": "0.14%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xA9aBEe56A0Ee419816698f1721dFFF14e3ECC0Fa",
+          "percentage": "0.000000000000000004",
+          "totalSIR": "137"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.000000000000000004",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.000000000000000003"
+      }
+    },
+    "0x8B77edDCa6A168D90f456BE6b8E00877D4fd6048": {
+      "allocation": "294",
+      "allocationPerc": "0.13%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8B77edDCa6A168D90f456BE6b8E00877D4fd6048",
+          "percentage": "0.682827542567142573",
+          "totalSIR": "21858883949377277043"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8B77edDCa6A168D90f456BE6b8E00877D4fd6048",
+          "percentage": "0.035993553924733753",
+          "totalSIR": "709065901110672000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.682827542567142573",
+        "hyperEVMPercentage": "0.035993553924733753",
+        "weightedPercentage": "0.597717807219457201"
+      }
+    },
+    "0xaC4Cb8282d291a74e8C881620E3AFaF6dE98d6aE": {
+      "allocation": "271",
+      "allocationPerc": "0.12%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xaC4Cb8282d291a74e8C881620E3AFaF6dE98d6aE",
+          "percentage": "0.566500902474142349",
+          "totalSIR": "18134999999918928000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xaC4Cb8282d291a74e8C881620E3AFaF6dE98d6aE",
+          "percentage": "0.452318731798917127",
+          "totalSIR": "8910589652327808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.566500902474142349",
+        "hyperEVMPercentage": "0.452318731798917127",
+        "weightedPercentage": "0.551476932648454819"
+      }
+    },
+    "0x6ab791754298D6D6d7C182DC1572126B4eD24897": {
+      "allocation": "268",
+      "allocationPerc": "0.12%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x6ab791754298D6D6d7C182DC1572126B4eD24897",
+          "percentage": "0.560114360134690923",
+          "totalSIR": "17930552054964912000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x6ab791754298D6D6d7C182DC1572126B4eD24897",
+          "percentage": "0.447219441189589321",
+          "totalSIR": "8810134634785248000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.560114360134690923",
+        "hyperEVMPercentage": "0.447219441189589321",
+        "weightedPercentage": "0.545259765536651238"
+      }
+    },
+    "0x78086Ad810f8F99A0B6c92a9A6c8857d3c665622": {
+      "allocation": "216",
+      "allocationPerc": "0.099%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x78086Ad810f8F99A0B6c92a9A6c8857d3c665622",
+          "percentage": "0.450953601733658547",
+          "totalSIR": "14436064499961888000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x78086Ad810f8F99A0B6c92a9A6c8857d3c665622",
+          "percentage": "0.360060787803693396",
+          "totalSIR": "7093126382921712000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.450953601733658547",
+        "hyperEVMPercentage": "0.360060787803693396",
+        "weightedPercentage": "0.438994020953399974"
+      }
+    },
+    "0x1CF2B8c64AEd32bFf2Ae80e701681316d3212aFd": {
+      "allocation": "202",
+      "allocationPerc": "0.092%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x1CF2B8c64AEd32bFf2Ae80e701681316d3212aFd",
+          "percentage": "3.126805409236928472",
+          "totalSIR": "61597448802485995323"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "3.126805409236928472",
+        "weightedPercentage": "0.411421764373280062"
+      }
+    },
+    "0xb4D502361a3c6f823EEb9A99Af09E110382206ee": {
+      "allocation": "202",
+      "allocationPerc": "0.092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xb4D502361a3c6f823EEb9A99Af09E110382206ee",
+          "percentage": "0.426113128706535507",
+          "totalSIR": "13640863686728541914"
+        },
+        "hyperevm": {
+          "originalAddress": "0xb4D502361a3c6f823EEb9A99Af09E110382206ee",
+          "percentage": "0.306622650049806454",
+          "totalSIR": "6040405626883827908"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.426113128706535507",
+        "hyperEVMPercentage": "0.306622650049806454",
+        "weightedPercentage": "0.410390697304334315"
+      }
+    },
+    "0xE19618C08F74b7e80278Ec14b63797419dACCDf8": {
+      "allocation": "194",
+      "allocationPerc": "0.089%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xE19618C08F74b7e80278Ec14b63797419dACCDf8",
+          "percentage": "0.406146024018126483",
+          "totalSIR": "13001670629945712000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xE19618C08F74b7e80278Ec14b63797419dACCDf8",
+          "percentage": "0.324284486939048093",
+          "totalSIR": "6388340324172336000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.406146024018126483",
+        "hyperEVMPercentage": "0.324284486939048093",
+        "weightedPercentage": "0.395374769139300379"
+      }
+    },
+    "0xca4aD39F872E89Ef23eABd5716363Fc22513E147": {
+      "allocation": "189",
+      "allocationPerc": "0.087%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xca4aD39F872E89Ef23eABd5716363Fc22513E147",
+          "percentage": "0.395614016907365648",
+          "totalSIR": "12664516799971872000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xca4aD39F872E89Ef23eABd5716363Fc22513E147",
+          "percentage": "0.315875278622169857",
+          "totalSIR": "6222680581727808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.395614016907365648",
+        "hyperEVMPercentage": "0.315875278622169857",
+        "weightedPercentage": "0.38512207765931357"
+      }
+    },
+    "0xEdA726014938d2E6Ed51c7d5A53193cf9713cdF7": {
+      "allocation": "188",
+      "allocationPerc": "0.086%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xEdA726014938d2E6Ed51c7d5A53193cf9713cdF7",
+          "percentage": "0.393718127219543709",
+          "totalSIR": "12603824999944128000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xEdA726014938d2E6Ed51c7d5A53193cf9713cdF7",
+          "percentage": "0.314361518598710608",
+          "totalSIR": "6192859808337552000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.393718127219543709",
+        "hyperEVMPercentage": "0.314361518598710608",
+        "weightedPercentage": "0.383276468190486722"
+      }
+    },
+    "0x241F1A461Da47Ccd40B48c38340896A9948A4725": {
+      "allocation": "172",
+      "allocationPerc": "0.079%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x241F1A461Da47Ccd40B48c38340896A9948A4725",
+          "percentage": "0.360853706410820273",
+          "totalSIR": "11551759118388468731"
+        },
+        "hyperevm": {
+          "originalAddress": "0x241F1A461Da47Ccd40B48c38340896A9948A4725",
+          "percentage": "0.282014106151536515",
+          "totalSIR": "5555622173970672000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.360853706410820273",
+        "hyperEVMPercentage": "0.282014106151536515",
+        "weightedPercentage": "0.35048007479775662"
+      }
+    },
+    "0x7DF76FDEedE91d3cB80e4a86158dD9f6D206c98E": {
+      "allocation": "147",
+      "allocationPerc": "0.067%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x7DF76FDEedE91d3cB80e4a86158dD9f6D206c98E",
+          "percentage": "0.282786183357474112",
+          "totalSIR": "9052637714727995380"
+        },
+        "hyperevm": {
+          "originalAddress": "0x7DF76FDEedE91d3cB80e4a86158dD9f6D206c98E",
+          "percentage": "0.416035194559282138",
+          "totalSIR": "8195811137205264000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.282786183357474112",
+        "hyperEVMPercentage": "0.416035194559282138",
+        "weightedPercentage": "0.300318947989290957"
+      }
+    },
+    "0x75d4bdBf6593ed463e9625694272a0FF9a6D346F": {
+      "allocation": "146",
+      "allocationPerc": "0.067%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x75d4bdBf6593ed463e9625694272a0FF9a6D346F",
+          "percentage": "0.330108779686725236",
+          "totalSIR": "10567543129139589374"
+        },
+        "hyperevm": {
+          "originalAddress": "0x75d4bdBf6593ed463e9625694272a0FF9a6D346F",
+          "percentage": "0.088232437921834475",
+          "totalSIR": "1738161595075104000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.330108779686725236",
+        "hyperEVMPercentage": "0.088232437921834475",
+        "weightedPercentage": "0.298282945243976451"
+      }
+    },
+    "0xde3697dDA384ce178d04D8879F7a66423F72A326": {
+      "allocation": "142",
+      "allocationPerc": "0.065%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xde3697dDA384ce178d04D8879F7a66423F72A326",
+          "percentage": "0.297280790253737087",
+          "totalSIR": "9516643499916576000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xde3697dDA384ce178d04D8879F7a66423F72A326",
+          "percentage": "0.237361793155640154",
+          "totalSIR": "4675980429859536000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.297280790253737087",
+        "hyperEVMPercentage": "0.237361793155640154",
+        "weightedPercentage": "0.289396711688198016"
+      }
+    },
+    "0x65665e10EB86D72b02067863342277EA2DF78516": {
+      "allocation": "135",
+      "allocationPerc": "0.062%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x65665e10EB86D72b02067863342277EA2DF78516",
+          "percentage": "0.283250451235593492",
+          "totalSIR": "9067499999912160000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x65665e10EB86D72b02067863342277EA2DF78516",
+          "percentage": "0.226159365894656078",
+          "totalSIR": "4455294826069296000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.283250451235593492",
+        "hyperEVMPercentage": "0.226159365894656078",
+        "weightedPercentage": "0.275738466322312253"
+      }
+    },
+    "0x03eAB50f733c4DbeaE6B120755776eE7c931243C": {
+      "allocation": "131",
+      "allocationPerc": "0.060%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x03eAB50f733c4DbeaE6B120755776eE7c931243C",
+          "percentage": "0.272317155626724664",
+          "totalSIR": "8717499999912160000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x03eAB50f733c4DbeaE6B120755776eE7c931243C",
+          "percentage": "0.224912278131814046",
+          "totalSIR": "4430727443527056000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.272317155626724664",
+        "hyperEVMPercentage": "0.224912278131814046",
+        "weightedPercentage": "0.266079671745815372"
+      }
+    },
+    "0x9b9AE2dF9Fc756023df3Aa93B8EB34B200110324": {
+      "allocation": "124",
+      "allocationPerc": "0.057%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x9b9AE2dF9Fc756023df3Aa93B8EB34B200110324",
+          "percentage": "0.277756023544040686",
+          "totalSIR": "8891610701676818220"
+        },
+        "hyperevm": {
+          "originalAddress": "0x9b9AE2dF9Fc756023df3Aa93B8EB34B200110324",
+          "percentage": "0.089102554901758941",
+          "totalSIR": "1755302727671568000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.277756023544040686",
+        "hyperEVMPercentage": "0.089102554901758941",
+        "weightedPercentage": "0.252933198722687824"
+      }
+    },
+    "0x476e48a832C593EE17317c008870a8aa4E649610": {
+      "allocation": "123",
+      "allocationPerc": "0.056%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x476e48a832C593EE17317c008870a8aa4E649610",
+          "percentage": "0.288800232396479849",
+          "totalSIR": "9245161290322580932"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.288800232396479849",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.250800201817995658"
+      }
+    },
+    "0x32cf4d1df6fb7bB173183CF8b51EF9499c803634": {
+      "allocation": "123",
+      "allocationPerc": "0.056%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x32cf4d1df6fb7bB173183CF8b51EF9499c803634",
+          "percentage": "0.256966508865938226",
+          "totalSIR": "8226090404993952000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x32cf4d1df6fb7bB173183CF8b51EF9499c803634",
+          "percentage": "0.205173133698561311",
+          "totalSIR": "4041870198032880000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.256966508865938226",
+        "hyperEVMPercentage": "0.205173133698561311",
+        "weightedPercentage": "0.250151591080757052"
+      }
+    },
+    "0xa485B739e99334f4B92B04da2122e2923a054688": {
+      "allocation": "119",
+      "allocationPerc": "0.054%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa485B739e99334f4B92B04da2122e2923a054688",
+          "percentage": "0.239203307044350689",
+          "totalSIR": "7657449360246889844"
+        },
+        "hyperevm": {
+          "originalAddress": "0xa485B739e99334f4B92B04da2122e2923a054688",
+          "percentage": "0.266334586504321772",
+          "totalSIR": "5246738734705871838"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.239203307044350689",
+        "hyperEVMPercentage": "0.266334586504321772",
+        "weightedPercentage": "0.242773212236452147"
+      }
+    },
+    "0xaEA8C6444a5E4EfD738a6eC51F3D0ED0928C110B": {
+      "allocation": "112",
+      "allocationPerc": "0.051%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xaEA8C6444a5E4EfD738a6eC51F3D0ED0928C110B",
+          "percentage": "0.233583288727970642",
+          "totalSIR": "7477539616551912114"
+        },
+        "hyperevm": {
+          "originalAddress": "0xaEA8C6444a5E4EfD738a6eC51F3D0ED0928C110B",
+          "percentage": "0.186502963128298939",
+          "totalSIR": "3674071526443632000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.233583288727970642",
+        "hyperEVMPercentage": "0.186502963128298939",
+        "weightedPercentage": "0.227388509043803312"
+      }
+    },
+    "0x1ff241abaD54DEcB967Bd0f57c2a584C7d1ca8BD": {
+      "allocation": "108",
+      "allocationPerc": "0.049%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1ff241abaD54DEcB967Bd0f57c2a584C7d1ca8BD",
+          "percentage": "0.226600360988474794",
+          "totalSIR": "7253999999929728000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1ff241abaD54DEcB967Bd0f57c2a584C7d1ca8BD",
+          "percentage": "0.180927492717645856",
+          "totalSIR": "3564235860893280000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.226600360988474794",
+        "hyperEVMPercentage": "0.180927492717645856",
+        "weightedPercentage": "0.220590773058102565"
+      }
+    },
+    "0xBA5EDc0d2Ae493C9574328d77dc36eEF19F699e2": {
+      "allocation": "107",
+      "allocationPerc": "0.049%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xBA5EDc0d2Ae493C9574328d77dc36eEF19F699e2",
+          "percentage": "0.224586072614225888",
+          "totalSIR": "7189517984972112000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xBA5EDc0d2Ae493C9574328d77dc36eEF19F699e2",
+          "percentage": "0.17931919807822339",
+          "totalSIR": "3532552774245648000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.224586072614225888",
+        "hyperEVMPercentage": "0.17931919807822339",
+        "weightedPercentage": "0.218629904912120296"
+      }
+    },
+    "0xB25e55e36CC998a546639365272F88FE2ce50753": {
+      "allocation": "100",
+      "allocationPerc": "0.046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xB25e55e36CC998a546639365272F88FE2ce50753",
+          "percentage": "0.214146998128035631",
+          "totalSIR": "6855339142574142365"
+        },
+        "hyperevm": {
+          "originalAddress": "0xB25e55e36CC998a546639365272F88FE2ce50753",
+          "percentage": "0.139371602860981682",
+          "totalSIR": "2745593040868128000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.214146998128035631",
+        "hyperEVMPercentage": "0.139371602860981682",
+        "weightedPercentage": "0.204308130329739058"
+      }
+    },
+    "0x02fEb744cA516FD6E41D940Ae2d0F7Cb6FCB1ac3": {
+      "allocation": "96",
+      "allocationPerc": "0.044%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x02fEb744cA516FD6E41D940Ae2d0F7Cb6FCB1ac3",
+          "percentage": "0.204748153978042858",
+          "totalSIR": "6554460471569488542"
+        },
+        "hyperevm": {
+          "originalAddress": "0x02fEb744cA516FD6E41D940Ae2d0F7Cb6FCB1ac3",
+          "percentage": "0.135196796071919278",
+          "totalSIR": "2663350171935552000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.204748153978042858",
+        "hyperEVMPercentage": "0.135196796071919278",
+        "weightedPercentage": "0.195596659516710808"
+      }
+    },
+    "0xe59813A4a120288dbf42630C051e3921E5dAbCd8": {
+      "allocation": "90",
+      "allocationPerc": "0.041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xe59813A4a120288dbf42630C051e3921E5dAbCd8",
+          "percentage": "0.188833634158047449",
+          "totalSIR": "6044999999972976000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xe59813A4a120288dbf42630C051e3921E5dAbCd8",
+          "percentage": "0.150772910599639042",
+          "totalSIR": "2970196550775936000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.188833634158047449",
+        "hyperEVMPercentage": "0.150772910599639042",
+        "weightedPercentage": "0.183825644216151605"
+      }
+    },
+    "0x80BfB857770a802f7eF375921AD5E83c76214a2d": {
+      "allocation": "90",
+      "allocationPerc": "0.041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x80BfB857770a802f7eF375921AD5E83c76214a2d",
+          "percentage": "0.178672322426133009",
+          "totalSIR": "5719712983742925532"
+        },
+        "hyperevm": {
+          "originalAddress": "0x80BfB857770a802f7eF375921AD5E83c76214a2d",
+          "percentage": "0.215544526847587332",
+          "totalSIR": "4246184594004035381"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.178672322426133009",
+        "hyperEVMPercentage": "0.215544526847587332",
+        "weightedPercentage": "0.183523928271061209"
+      }
+    },
+    "0xAA7A9d80971E58641442774C373C94AaFee87d66": {
+      "allocation": "78",
+      "allocationPerc": "0.036%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xAA7A9d80971E58641442774C373C94AaFee87d66",
+          "percentage": "0.164345181470171983",
+          "totalSIR": "5261068169409110498"
+        },
+        "hyperevm": {
+          "originalAddress": "0xAA7A9d80971E58641442774C373C94AaFee87d66",
+          "percentage": "0.131220274732674372",
+          "totalSIR": "2585013487189344000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.164345181470171983",
+        "hyperEVMPercentage": "0.131220274732674372",
+        "weightedPercentage": "0.159986641109974928"
+      }
+    },
+    "0x05e41899688b67fFB901f885a9041282a7F7c903": {
+      "allocation": "78",
+      "allocationPerc": "0.036%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x05e41899688b67fFB901f885a9041282a7F7c903",
+          "percentage": "0.177224635692397447",
+          "totalSIR": "5673369193642122661"
+        },
+        "hyperevm": {
+          "originalAddress": "0x05e41899688b67fFB901f885a9041282a7F7c903",
+          "percentage": "0.037495779859080656",
+          "totalSIR": "738659455224192000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.177224635692397447",
+        "hyperEVMPercentage": "0.037495779859080656",
+        "weightedPercentage": "0.158839259924855763"
+      }
+    },
+    "0xa47bEA3BBfC9a9655E1Cad064217d7Eb0dcDc579": {
+      "allocation": "64",
+      "allocationPerc": "0.029%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa47bEA3BBfC9a9655E1Cad064217d7Eb0dcDc579",
+          "percentage": "0.134019866393481915",
+          "totalSIR": "4290284916440827687"
+        },
+        "hyperevm": {
+          "originalAddress": "0xa47bEA3BBfC9a9655E1Cad064217d7Eb0dcDc579",
+          "percentage": "0.10700723641814149",
+          "totalSIR": "2108021416136208000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.134019866393481915",
+        "hyperEVMPercentage": "0.10700723641814149",
+        "weightedPercentage": "0.130465572975673964"
+      }
+    },
+    "0xA6f4fa9840Aa6825446c820aF6d5eCcf9f78BA05": {
+      "allocation": "63",
+      "allocationPerc": "0.029%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xA6f4fa9840Aa6825446c820aF6d5eCcf9f78BA05",
+          "percentage": "0.132577073204262478",
+          "totalSIR": "4244097779982432000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xA6f4fa9840Aa6825446c820aF6d5eCcf9f78BA05",
+          "percentage": "0.105855248163526894",
+          "totalSIR": "2085327475117344000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.132577073204262478",
+        "hyperEVMPercentage": "0.105855248163526894",
+        "weightedPercentage": "0.129061043593639374"
+      }
+    },
+    "0x3E0c233A3682122C7bC5AD86Cc56cfc13a910C28": {
+      "allocation": "63",
+      "allocationPerc": "0.029%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x3E0c233A3682122C7bC5AD86Cc56cfc13a910C28",
+          "percentage": "0.139206778467193831",
+          "totalSIR": "4456329930748000136"
+        },
+        "hyperevm": {
+          "originalAddress": "0x3E0c233A3682122C7bC5AD86Cc56cfc13a910C28",
+          "percentage": "0.0611144816595137",
+          "totalSIR": "1203943214371968000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.139206778467193831",
+        "hyperEVMPercentage": "0.0611144816595137",
+        "weightedPercentage": "0.128931476255656971"
+      }
+    },
+    "0x13E009E182bc7ee1F64fE5Ac09DA2Db33c02e3be": {
+      "allocation": "60",
+      "allocationPerc": "0.027%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x13E009E182bc7ee1F64fE5Ac09DA2Db33c02e3be",
+          "percentage": "0.13543776015889062",
+          "totalSIR": "4335674964935491103"
+        },
+        "hyperevm": {
+          "originalAddress": "0x13E009E182bc7ee1F64fE5Ac09DA2Db33c02e3be",
+          "percentage": "0.037740570342493889",
+          "totalSIR": "743481779384448000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.13543776015889062",
+        "hyperEVMPercentage": "0.037740570342493889",
+        "weightedPercentage": "0.122582866761996313"
+      }
+    },
+    "0xA6a49d09321f701AB4295e5eB115E65EcF9b83B5": {
+      "allocation": "58",
+      "allocationPerc": "0.027%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xA6a49d09321f701AB4295e5eB115E65EcF9b83B5",
+          "percentage": "0.119606484246322631",
+          "totalSIR": "3828879322741008374"
+        },
+        "hyperevm": {
+          "originalAddress": "0xA6a49d09321f701AB4295e5eB115E65EcF9b83B5",
+          "percentage": "0.105888910033319094",
+          "totalSIR": "2085990607301712000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.119606484246322631",
+        "hyperEVMPercentage": "0.105888910033319094",
+        "weightedPercentage": "0.117801540270927428"
+      }
+    },
+    "0x0D5f69C67DAE06ce606246A8bd88B552d1DdE140": {
+      "allocation": "55",
+      "allocationPerc": "0.025%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0D5f69C67DAE06ce606246A8bd88B552d1DdE140",
+          "percentage": "0.118747259943935968",
+          "totalSIR": "3801373571813411731"
+        },
+        "hyperevm": {
+          "originalAddress": "0x0D5f69C67DAE06ce606246A8bd88B552d1DdE140",
+          "percentage": "0.070087515147719175",
+          "totalSIR": "1380710201297328000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.118747259943935968",
+        "hyperEVMPercentage": "0.070087515147719175",
+        "weightedPercentage": "0.112344661944433758"
+      }
+    },
+    "0x8D677d312F2CA04dF98eB22ce886bE8E7804280d": {
+      "allocation": "52",
+      "allocationPerc": "0.024%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8D677d312F2CA04dF98eB22ce886bE8E7804280d",
+          "percentage": "0.110878572429037425",
+          "totalSIR": "3549478742592798854"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8D677d312F2CA04dF98eB22ce886bE8E7804280d",
+          "percentage": "0.081517334162353652",
+          "totalSIR": "1605875377708944000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.110878572429037425",
+        "hyperEVMPercentage": "0.081517334162353652",
+        "weightedPercentage": "0.10701525160447377"
+      }
+    },
+    "0xa233f74638Bd28A24CC2Ce23475eea7dC76881AC": {
+      "allocation": "47",
+      "allocationPerc": "0.022%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa233f74638Bd28A24CC2Ce23475eea7dC76881AC",
+          "percentage": "0.098280353232036619",
+          "totalSIR": "3146180699926368000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xa233f74638Bd28A24CC2Ce23475eea7dC76881AC",
+          "percentage": "0.078471269046979081",
+          "totalSIR": "1545868496743776000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.098280353232036619",
+        "hyperEVMPercentage": "0.078471269046979081",
+        "weightedPercentage": "0.095673894786634311"
+      }
+    },
+    "0x40FEfD52714f298b9EaD6760753aAA720438D4bB": {
+      "allocation": "45",
+      "allocationPerc": "0.021%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x40FEfD52714f298b9EaD6760753aAA720438D4bB",
+          "percentage": "0.094416817077546043",
+          "totalSIR": "3022499999939184000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x40FEfD52714f298b9EaD6760753aAA720438D4bB",
+          "percentage": "0.075386455295017036",
+          "totalSIR": "1485098275293360000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.094416817077546043",
+        "hyperEVMPercentage": "0.075386455295017036",
+        "weightedPercentage": "0.091912822106160647"
+      }
+    },
+    "0x16fD74300dcDc02E9b1E594f293c6EfFB299a3fc": {
+      "allocation": "45",
+      "allocationPerc": "0.021%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x16fD74300dcDc02E9b1E594f293c6EfFB299a3fc",
+          "percentage": "0.094416817077546043",
+          "totalSIR": "3022499999939184000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x16fD74300dcDc02E9b1E594f293c6EfFB299a3fc",
+          "percentage": "0.075386455295017036",
+          "totalSIR": "1485098275293360000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.094416817077546043",
+        "hyperEVMPercentage": "0.075386455295017036",
+        "weightedPercentage": "0.091912822106160647"
+      }
+    },
+    "0x053E6294400a9268E35Df445624F58087C7F388f": {
+      "allocation": "44",
+      "allocationPerc": "0.020%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x053E6294400a9268E35Df445624F58087C7F388f",
+          "percentage": "0.679879394681181565",
+          "totalSIR": "13393489752200294895"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.679879394681181565",
+        "weightedPercentage": "0.089457815089629153"
+      }
+    },
+    "0xF77259F9584d6C1EECAA4C77AfbAccEA63d7E226": {
+      "allocation": "43",
+      "allocationPerc": "0.020%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xF77259F9584d6C1EECAA4C77AfbAccEA63d7E226",
+          "percentage": "0.087802190861669504",
+          "totalSIR": "2810750564235751729"
+        },
+        "hyperevm": {
+          "originalAddress": "0xF77259F9584d6C1EECAA4C77AfbAccEA63d7E226",
+          "percentage": "0.092778185110101905",
+          "totalSIR": "1827711916585735206"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.087802190861669504",
+        "hyperEVMPercentage": "0.092778185110101905",
+        "weightedPercentage": "0.088456926946989556"
+      }
+    },
+    "0xbe1E110f4A2fD54622CD516e86b29f619ad994bF": {
+      "allocation": "43",
+      "allocationPerc": "0.020%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xbe1E110f4A2fD54622CD516e86b29f619ad994bF",
+          "percentage": "0.090092526856497967",
+          "totalSIR": "2884069499977296000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xbe1E110f4A2fD54622CD516e86b29f619ad994bF",
+          "percentage": "0.071933755644479077",
+          "totalSIR": "1417080774323808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.090092526856497967",
+        "hyperEVMPercentage": "0.071933755644479077",
+        "weightedPercentage": "0.087703214854916534"
+      }
+    },
+    "0x98ccC3f58988f55A66420F69Cb9987f10F1D6052": {
+      "allocation": "41",
+      "allocationPerc": "0.019%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x98ccC3f58988f55A66420F69Cb9987f10F1D6052",
+          "percentage": "0.640435902069899382",
+          "totalSIR": "12616460740565184031"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.640435902069899382",
+        "weightedPercentage": "0.08426788185130255"
+      }
+    },
+    "0x065297f5C6fE2a91DEe1934B419800CF43a0DFBF": {
+      "allocation": "40",
+      "allocationPerc": "0.018%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x065297f5C6fE2a91DEe1934B419800CF43a0DFBF",
+          "percentage": "0.084604630630261388",
+          "totalSIR": "2708389289005525995"
+        },
+        "hyperevm": {
+          "originalAddress": "0x065297f5C6fE2a91DEe1934B419800CF43a0DFBF",
+          "percentage": "0.067551982818432983",
+          "totalSIR": "1330760715352704000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.084604630630261388",
+        "hyperEVMPercentage": "0.067551982818432983",
+        "weightedPercentage": "0.082360861181336597"
+      }
+    },
+    "0x32dd21D4Ad7A68322E1104baDB61c4c1363E6101": {
+      "allocation": "40",
+      "allocationPerc": "0.018%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x32dd21D4Ad7A68322E1104baDB61c4c1363E6101",
+          "percentage": "0.0804030742174832",
+          "totalSIR": "2573887781218661148"
+        },
+        "hyperevm": {
+          "originalAddress": "0x32dd21D4Ad7A68322E1104baDB61c4c1363E6101",
+          "percentage": "0.09036364135525",
+          "totalSIR": "1780145881653888000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0804030742174832",
+        "hyperEVMPercentage": "0.09036364135525",
+        "weightedPercentage": "0.081713675156663042"
+      }
+    },
+    "0x078a4afb6A3cC50e67600945AB7f0f222B170761": {
+      "allocation": "38",
+      "allocationPerc": "0.017%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x078a4afb6A3cC50e67600945AB7f0f222B170761",
+          "percentage": "0.047479465457748978",
+          "totalSIR": "1519927156888739845"
+        },
+        "hyperevm": {
+          "originalAddress": "0x078a4afb6A3cC50e67600945AB7f0f222B170761",
+          "percentage": "0.283577392256020329",
+          "totalSIR": "5586418601372298955"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.047479465457748978",
+        "hyperEVMPercentage": "0.283577392256020329",
+        "weightedPercentage": "0.07854498214173205"
+      }
+    },
+    "0x17A779123dbC283eb0e0e87602cc783bdb1DC55a": {
+      "allocation": "38",
+      "allocationPerc": "0.017%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x17A779123dbC283eb0e0e87602cc783bdb1DC55a",
+          "percentage": "0.057072502604089917",
+          "totalSIR": "1827022393433497111"
+        },
+        "hyperevm": {
+          "originalAddress": "0x17A779123dbC283eb0e0e87602cc783bdb1DC55a",
+          "percentage": "0.212286969564899098",
+          "totalSIR": "4182011359127061483"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.057072502604089917",
+        "hyperEVMPercentage": "0.212286969564899098",
+        "weightedPercentage": "0.077495458783143756"
+      }
+    },
+    "0xFfe296bbbc86dFaC056B42c6180d9f8b4cB412aa": {
+      "allocation": "38",
+      "allocationPerc": "0.017%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xFfe296bbbc86dFaC056B42c6180d9f8b4cB412aa",
+          "percentage": "0.056502409959562268",
+          "totalSIR": "1808772413489405828"
+        },
+        "hyperevm": {
+          "originalAddress": "0xFfe296bbbc86dFaC056B42c6180d9f8b4cB412aa",
+          "percentage": "0.215966389757291588",
+          "totalSIR": "4254495209978221390"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.056502409959562268",
+        "hyperEVMPercentage": "0.215966389757291588",
+        "weightedPercentage": "0.077484512564526652"
+      }
+    },
+    "0xdF58360e945F6a302FFFB012D114C9e2bE2F212a": {
+      "allocation": "35",
+      "allocationPerc": "0.016%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xdF58360e945F6a302FFFB012D114C9e2bE2F212a",
+          "percentage": "0.074400451856148744",
+          "totalSIR": "2381729999921424000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xdF58360e945F6a302FFFB012D114C9e2bE2F212a",
+          "percentage": "0.059404526770264281",
+          "totalSIR": "1170257440887648000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.074400451856148744",
+        "hyperEVMPercentage": "0.059404526770264281",
+        "weightedPercentage": "0.072427303818532367"
+      }
+    },
+    "0x65a831D9fB2CC87A7956eB8E4720956f6bfC6eeA": {
+      "allocation": "34",
+      "allocationPerc": "0.016%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x65a831D9fB2CC87A7956eB8E4720956f6bfC6eeA",
+          "percentage": "0.072859569403521877",
+          "totalSIR": "2332402799988960000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x65a831D9fB2CC87A7956eB8E4720956f6bfC6eeA",
+          "percentage": "0.058174219825489641",
+          "totalSIR": "1146020637145968000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.072859569403521877",
+        "hyperEVMPercentage": "0.058174219825489641",
+        "weightedPercentage": "0.070927286564307109"
+      }
+    },
+    "0x6422D607CA13457589A1f2dbf0ec63d5Adf87BFB": {
+      "allocation": "32",
+      "allocationPerc": "0.015%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x6422D607CA13457589A1f2dbf0ec63d5Adf87BFB",
+          "percentage": "0.068357775563398583",
+          "totalSIR": "2188289999932128000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x6422D607CA13457589A1f2dbf0ec63d5Adf87BFB",
+          "percentage": "0.054579793635609377",
+          "totalSIR": "1075211151352128000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.068357775563398583",
+        "hyperEVMPercentage": "0.054579793635609377",
+        "weightedPercentage": "0.06654488320447895"
+      }
+    },
+    "0x1E6a29e9c42839e982a68DD6E42d465BA99323ff": {
+      "allocation": "31",
+      "allocationPerc": "0.014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1E6a29e9c42839e982a68DD6E42d465BA99323ff",
+          "percentage": "0.06752029523259679",
+          "totalSIR": "2161480323667374202"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1E6a29e9c42839e982a68DD6E42d465BA99323ff",
+          "percentage": "0.045819920414761361",
+          "totalSIR": "902643379579872000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.06752029523259679",
+        "hyperEVMPercentage": "0.045819920414761361",
+        "weightedPercentage": "0.064664982756565812"
+      }
+    },
+    "0xF613cfD07af6D011fD671F98064214aB5B2942CF": {
+      "allocation": "30",
+      "allocationPerc": "0.014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xF613cfD07af6D011fD671F98064214aB5B2942CF",
+          "percentage": "0.06351985785715643",
+          "totalSIR": "2033417099961216000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xF613cfD07af6D011fD671F98064214aB5B2942CF",
+          "percentage": "0.050716991662142397",
+          "totalSIR": "999114715644336000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.06351985785715643",
+        "hyperEVMPercentage": "0.050716991662142397",
+        "weightedPercentage": "0.061835270199917741"
+      }
+    },
+    "0x5fbD6AdE9FF68644Ff9b612eCd00F201E154802A": {
+      "allocation": "26",
+      "allocationPerc": "0.012%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x5fbD6AdE9FF68644Ff9b612eCd00F201E154802A",
+          "percentage": "0.061792922806490317",
+          "totalSIR": "1978133927406836076"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.061792922806490317",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.053662275068794222"
+      }
+    },
+    "0x7edB0CBfe1217Fe53Af0Fb871D92c1c627C6673C": {
+      "allocation": "25",
+      "allocationPerc": "0.011%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x7edB0CBfe1217Fe53Af0Fb871D92c1c627C6673C",
+          "percentage": "0.052271587593337148",
+          "totalSIR": "1673334035057781600"
+        },
+        "hyperevm": {
+          "originalAddress": "0x7edB0CBfe1217Fe53Af0Fb871D92c1c627C6673C",
+          "percentage": "0.054590286232598499",
+          "totalSIR": "1075417853439802934"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.052271587593337148",
+        "hyperEVMPercentage": "0.054590286232598499",
+        "weightedPercentage": "0.052576679519555746"
+      }
+    },
+    "0xc4Ab0e3F12309f37A5cdf3A4b3B7C70A53eeBBa9": {
+      "allocation": "25",
+      "allocationPerc": "0.011%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xc4Ab0e3F12309f37A5cdf3A4b3B7C70A53eeBBa9",
+          "percentage": "0.052643040529023996",
+          "totalSIR": "1685225099942640000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xc4Ab0e3F12309f37A5cdf3A4b3B7C70A53eeBBa9",
+          "percentage": "0.042032472014961086",
+          "totalSIR": "828031394385792000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.052643040529023996",
+        "hyperEVMPercentage": "0.042032472014961086",
+        "weightedPercentage": "0.051246913092963086"
+      }
+    },
+    "0xAacc079965F0F9473BF4299d930eF639690a9792": {
+      "allocation": "23",
+      "allocationPerc": "0.011%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xAacc079965F0F9473BF4299d930eF639690a9792",
+          "percentage": "0.049096744880442156",
+          "totalSIR": "1571699999972160000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xAacc079965F0F9473BF4299d930eF639690a9792",
+          "percentage": "0.039200956751487865",
+          "totalSIR": "772251103114704000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.049096744880442156",
+        "hyperEVMPercentage": "0.039200956751487865",
+        "weightedPercentage": "0.047794667495053433"
+      }
+    },
+    "0x8851A0af3a12121E335761Fe7B6Aa58198C12751": {
+      "allocation": "23",
+      "allocationPerc": "0.011%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8851A0af3a12121E335761Fe7B6Aa58198C12751",
+          "percentage": "0.036902594063594814",
+          "totalSIR": "1181337117765398079"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8851A0af3a12121E335761Fe7B6Aa58198C12751",
+          "percentage": "0.11881886901246196",
+          "totalSIR": "2340708244633152000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.036902594063594814",
+        "hyperEVMPercentage": "0.11881886901246196",
+        "weightedPercentage": "0.047681051293708912"
+      }
+    },
+    "0xBC10d1926BF88367422e4343bFdC5515204aF3E2": {
+      "allocation": "23",
+      "allocationPerc": "0.011%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xBC10d1926BF88367422e4343bFdC5515204aF3E2",
+          "percentage": "0.048209037966890965",
+          "totalSIR": "1543282454992320000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xBC10d1926BF88367422e4343bFdC5515204aF3E2",
+          "percentage": "0.038492173299978754",
+          "totalSIR": "758288209153536000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.048209037966890965",
+        "hyperEVMPercentage": "0.038492173299978754",
+        "weightedPercentage": "0.046930503142297253"
+      }
+    },
+    "0x81B55FBe66C5FFbb8468328E924AF96a84438F14": {
+      "allocation": "22",
+      "allocationPerc": "0.010%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x81B55FBe66C5FFbb8468328E924AF96a84438F14",
+          "percentage": "0.047208408537295339",
+          "totalSIR": "1511249999922288000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x81B55FBe66C5FFbb8468328E924AF96a84438F14",
+          "percentage": "0.037693227645107275",
+          "totalSIR": "742549137599376000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.047208408537295339",
+        "hyperEVMPercentage": "0.037693227645107275",
+        "weightedPercentage": "0.04595641105148112"
+      }
+    },
+    "0xb1f55485d7ebA772F0d454Ceb0EA9a27586Ad86f": {
+      "allocation": "21",
+      "allocationPerc": "0.0096%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xb1f55485d7ebA772F0d454Ceb0EA9a27586Ad86f",
+          "percentage": "0.044564737658663013",
+          "totalSIR": "1426619999909232000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xb1f55485d7ebA772F0d454Ceb0EA9a27586Ad86f",
+          "percentage": "0.035582406898095444",
+          "totalSIR": "700966385915760000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.044564737658663013",
+        "hyperEVMPercentage": "0.035582406898095444",
+        "weightedPercentage": "0.043382852032272543"
+      }
+    },
+    "0x193641EA463C3B9244cF9F00b77EE5220d4154e9": {
+      "allocation": "19",
+      "allocationPerc": "0.0087%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x193641EA463C3B9244cF9F00b77EE5220d4154e9",
+          "percentage": "0.043766039191458753",
+          "totalSIR": "1401051820512826449"
+        },
+        "hyperevm": {
+          "originalAddress": "0x193641EA463C3B9244cF9F00b77EE5220d4154e9",
+          "percentage": "0.005660668381618602",
+          "totalSIR": "111514048745904000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.043766039191458753",
+        "hyperEVMPercentage": "0.005660668381618602",
+        "weightedPercentage": "0.038752174611216627"
+      }
+    },
+    "0x49a47bd22881c6E1173cdEA2697725c959FCE28d": {
+      "allocation": "18",
+      "allocationPerc": "0.0082%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x49a47bd22881c6E1173cdEA2697725c959FCE28d",
+          "percentage": "0.013468998129320984",
+          "totalSIR": "431173683938293866"
+        },
+        "hyperevm": {
+          "originalAddress": "0x49a47bd22881c6E1173cdEA2697725c959FCE28d",
+          "percentage": "0.193323862932866387",
+          "totalSIR": "3808441904995991085"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.013468998129320984",
+        "hyperEVMPercentage": "0.193323862932866387",
+        "weightedPercentage": "0.037134111919261168"
+      }
+    },
+    "0xeeFbdAe2b62F9A1639bCBa81A7E76e84B2C6813B": {
+      "allocation": "17",
+      "allocationPerc": "0.0078%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xeeFbdAe2b62F9A1639bCBa81A7E76e84B2C6813B",
+          "percentage": "0.036585960823930461",
+          "totalSIR": "1171200957741276200"
+        },
+        "hyperevm": {
+          "originalAddress": "0xeeFbdAe2b62F9A1639bCBa81A7E76e84B2C6813B",
+          "percentage": "0.029051753211078202",
+          "totalSIR": "572313798535536000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.036585960823930461",
+        "hyperEVMPercentage": "0.029051753211078202",
+        "weightedPercentage": "0.035594617716976216"
+      }
+    },
+    "0xD84129917fB529c9621364C6294ceA6a4CE3e88D": {
+      "allocation": "16",
+      "allocationPerc": "0.0073%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xD84129917fB529c9621364C6294ceA6a4CE3e88D",
+          "percentage": "0.035051483586071058",
+          "totalSIR": "1122078803501237638"
+        },
+        "hyperevm": {
+          "originalAddress": "0xD84129917fB529c9621364C6294ceA6a4CE3e88D",
+          "percentage": "0.027986614905330215",
+          "totalSIR": "551330784350496000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.035051483586071058",
+        "hyperEVMPercentage": "0.027986614905330215",
+        "weightedPercentage": "0.034121895601763052"
+      }
+    },
+    "0xF2684832BDd60D89769fCe3bd784fBfA0Ba80435": {
+      "allocation": "16",
+      "allocationPerc": "0.0073%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xF2684832BDd60D89769fCe3bd784fBfA0Ba80435",
+          "percentage": "0.03393189338806652",
+          "totalSIR": "1086238139961168000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xF2684832BDd60D89769fCe3bd784fBfA0Ba80435",
+          "percentage": "0.027092685847101691",
+          "totalSIR": "533720558515968000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.03393189338806652",
+        "hyperEVMPercentage": "0.027092685847101691",
+        "weightedPercentage": "0.0330319976589922"
+      }
+    },
+    "0xCdd60e7B7ADe44053a67349A6E856c0aE33d2B91": {
+      "allocation": "15",
+      "allocationPerc": "0.0069%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xCdd60e7B7ADe44053a67349A6E856c0aE33d2B91",
+          "percentage": "0.035168312915105063",
+          "totalSIR": "1125818779682685850"
+        },
+        "hyperevm": {
+          "originalAddress": "0xCdd60e7B7ADe44053a67349A6E856c0aE33d2B91",
+          "percentage": "0.010473011259396687",
+          "totalSIR": "206316252668880000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.035168312915105063",
+        "hyperEVMPercentage": "0.010473011259396687",
+        "weightedPercentage": "0.031918931118301329"
+      }
+    },
+    "0x47bc8346c92261fF4a03d51425947Df78d098F79": {
+      "allocation": "15",
+      "allocationPerc": "0.0069%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x47bc8346c92261fF4a03d51425947Df78d098F79",
+          "percentage": "0.029892681100970601",
+          "totalSIR": "956933641934352348"
+        },
+        "hyperevm": {
+          "originalAddress": "0x47bc8346c92261fF4a03d51425947Df78d098F79",
+          "percentage": "0.038498063806811897",
+          "totalSIR": "758404250974368000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.029892681100970601",
+        "hyperEVMPercentage": "0.038498063806811897",
+        "weightedPercentage": "0.031024968299107613"
+      }
+    },
+    "0x1C5EB68630cCd90C3152FB9Dee3a1C2A7201631D": {
+      "allocation": "15",
+      "allocationPerc": "0.0069%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1C5EB68630cCd90C3152FB9Dee3a1C2A7201631D",
+          "percentage": "0.031724050537677183",
+          "totalSIR": "1015559999967456000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1C5EB68630cCd90C3152FB9Dee3a1C2A7201631D",
+          "percentage": "0.025329848978549426",
+          "totalSIR": "498993020487216000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.031724050537677183",
+        "hyperEVMPercentage": "0.025329848978549426",
+        "weightedPercentage": "0.030882708227265636"
+      }
+    },
+    "0xDABc594e331F3cC74D97dA9C2ad3cAB557bC3FbB": {
+      "allocation": "15",
+      "allocationPerc": "0.0069%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xDABc594e331F3cC74D97dA9C2ad3cAB557bC3FbB",
+          "percentage": "0.031623779876697289",
+          "totalSIR": "1012350104927712000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xDABc594e331F3cC74D97dA9C2ad3cAB557bC3FbB",
+          "percentage": "0.025249788561654",
+          "totalSIR": "497415846091824000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.031623779876697289",
+        "hyperEVMPercentage": "0.025249788561654",
+        "weightedPercentage": "0.030785096808928435"
+      }
+    },
+    "0xcf88FA6eE6D111b04bE9b06ef6fAD6bD6691B88c": {
+      "allocation": "15",
+      "allocationPerc": "0.0069%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xcf88FA6eE6D111b04bE9b06ef6fAD6bD6691B88c",
+          "percentage": "0.031546269290085521",
+          "totalSIR": "1009868812343606552"
+        },
+        "hyperevm": {
+          "originalAddress": "0xcf88FA6eE6D111b04bE9b06ef6fAD6bD6691B88c",
+          "percentage": "0.02518790077092028",
+          "totalSIR": "496196668841472000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.031546269290085521",
+        "hyperEVMPercentage": "0.02518790077092028",
+        "weightedPercentage": "0.030709641853353252"
+      }
+    },
+    "0x8957aaEE26aC91ca4628390800771F68b858E17C": {
+      "allocation": "14",
+      "allocationPerc": "0.0064%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8957aaEE26aC91ca4628390800771F68b858E17C",
+          "percentage": "0.031198202972957312",
+          "totalSIR": "998726407038471179"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8957aaEE26aC91ca4628390800771F68b858E17C",
+          "percentage": "0.02490998962032098",
+          "totalSIR": "490721874081264000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.031198202972957312",
+        "hyperEVMPercentage": "0.02490998962032098",
+        "weightedPercentage": "0.030370806479189373"
+      }
+    },
+    "0x0D55E988161e80c94322fA5833602e92BAEb129f": {
+      "allocation": "14",
+      "allocationPerc": "0.0064%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0D55E988161e80c94322fA5833602e92BAEb129f",
+          "percentage": "0.030766021292859757",
+          "totalSIR": "984891275030200709"
+        },
+        "hyperevm": {
+          "originalAddress": "0x0D55E988161e80c94322fA5833602e92BAEb129f",
+          "percentage": "0.024564917147365737",
+          "totalSIR": "483924014539632000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.030766021292859757",
+        "hyperEVMPercentage": "0.024564917147365737",
+        "weightedPercentage": "0.029950086536873701"
+      }
+    },
+    "0xC2789bABe1a5cd95E81AE5f2444E82E1391bF7ce": {
+      "allocation": "14",
+      "allocationPerc": "0.0064%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xC2789bABe1a5cd95E81AE5f2444E82E1391bF7ce",
+          "percentage": "0.03064996482675684",
+          "totalSIR": "981176039973072000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xC2789bABe1a5cd95E81AE5f2444E82E1391bF7ce",
+          "percentage": "0.024472252662171641",
+          "totalSIR": "482098542488928000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.03064996482675684",
+        "hyperEVMPercentage": "0.024472252662171641",
+        "weightedPercentage": "0.029837107962995629"
+      }
+    },
+    "0x3d707c2717DE2B0F25202809D9874721E6Ca9e62": {
+      "allocation": "14",
+      "allocationPerc": "0.0064%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x3d707c2717DE2B0F25202809D9874721E6Ca9e62",
+          "percentage": "0.011168431873492623",
+          "totalSIR": "357527253955483504"
+        },
+        "hyperevm": {
+          "originalAddress": "0x3d707c2717DE2B0F25202809D9874721E6Ca9e62",
+          "percentage": "0.145309730514730494",
+          "totalSIR": "2862572982457676039"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.011168431873492623",
+        "hyperEVMPercentage": "0.145309730514730494",
+        "weightedPercentage": "0.028818602747339711"
+      }
+    },
+    "0x19baFA77aaB2e1Fe6cbe4B2c60597b9060B105EE": {
+      "allocation": "13",
+      "allocationPerc": "0.0060%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x19baFA77aaB2e1Fe6cbe4B2c60597b9060B105EE",
+          "percentage": "0.032692493614612411",
+          "totalSIR": "1046562095680698881"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.032692493614612411",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.028390849717952883"
+      }
+    },
+    "0xAEe989FdA15dfA276bEbF116B81d26ba233235Ce": {
+      "allocation": "13",
+      "allocationPerc": "0.0060%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xAEe989FdA15dfA276bEbF116B81d26ba233235Ce",
+          "percentage": "0.028025091904849997",
+          "totalSIR": "897147805894944356"
+        },
+        "hyperevm": {
+          "originalAddress": "0xAEe989FdA15dfA276bEbF116B81d26ba233235Ce",
+          "percentage": "0.022376441010172311",
+          "totalSIR": "440811467011728000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.028025091904849997",
+        "hyperEVMPercentage": "0.022376441010172311",
+        "weightedPercentage": "0.027281848366076617"
+      }
+    },
+    "0xE48c64Ec6cf456a28F91e5B2bdA3A626DEDCC8E5": {
+      "allocation": "11",
+      "allocationPerc": "0.0050%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xE48c64Ec6cf456a28F91e5B2bdA3A626DEDCC8E5",
+          "percentage": "0.184113521577126921",
+          "totalSIR": "3626999999964864000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.184113521577126921",
+        "weightedPercentage": "0.024225463365411436"
+      }
+    },
+    "0x50812D1D77027DA036D5F768BEfEd24f2595a6dA": {
+      "allocation": "11",
+      "allocationPerc": "0.0050%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x50812D1D77027DA036D5F768BEfEd24f2595a6dA",
+          "percentage": "0.180778131692369697",
+          "totalSIR": "3561293478204432000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.180778131692369697",
+        "weightedPercentage": "0.023786596275311802"
+      }
+    },
+    "0xe4F047C5DEB2659f3659057fe5cAFB5bC6bD4307": {
+      "allocation": "11",
+      "allocationPerc": "0.0050%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xe4F047C5DEB2659f3659057fe5cAFB5bC6bD4307",
+          "percentage": "0.023415370635515133",
+          "totalSIR": "749579999994000000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xe4F047C5DEB2659f3659057fe5cAFB5bC6bD4307",
+          "percentage": "0.018695840912395827",
+          "totalSIR": "368304372257616000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.023415370635515133",
+        "hyperEVMPercentage": "0.018695840912395827",
+        "weightedPercentage": "0.022794379882473119"
+      }
+    },
+    "0x4cbB2af44186C3fa8151a75d46D17DCacE9eB7Cb": {
+      "allocation": "11",
+      "allocationPerc": "0.0050%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x4cbB2af44186C3fa8151a75d46D17DCacE9eB7Cb",
+          "percentage": "0.023129025477663514",
+          "totalSIR": "740413431300222996"
+        },
+        "hyperevm": {
+          "originalAddress": "0x4cbB2af44186C3fa8151a75d46D17DCacE9eB7Cb",
+          "percentage": "0.018467210597938264",
+          "totalSIR": "363800400233040000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.023129025477663514",
+        "hyperEVMPercentage": "0.018467210597938264",
+        "weightedPercentage": "0.022515628782962823"
+      }
+    },
+    "0xc867F80f97Df7753b7bc24d95CFd436ec90a5AF1": {
+      "allocation": "11",
+      "allocationPerc": "0.0050%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xc867F80f97Df7753b7bc24d95CFd436ec90a5AF1",
+          "percentage": "0.023005979315112751",
+          "totalSIR": "736474439944512000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xc867F80f97Df7753b7bc24d95CFd436ec90a5AF1",
+          "percentage": "0.01836896524131033",
+          "totalSIR": "361864986117696000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.023005979315112751",
+        "hyperEVMPercentage": "0.01836896524131033",
+        "weightedPercentage": "0.022395845884349274"
+      }
+    },
+    "0x3Aa9bd87EB687EBaa7c6f23701075C61846c6641": {
+      "allocation": "10",
+      "allocationPerc": "0.0046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x3Aa9bd87EB687EBaa7c6f23701075C61846c6641",
+          "percentage": "0.021932837771907377",
+          "totalSIR": "702120704935536000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x3Aa9bd87EB687EBaa7c6f23701075C61846c6641",
+          "percentage": "0.017512122790167688",
+          "totalSIR": "344985359115600000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.021932837771907377",
+        "hyperEVMPercentage": "0.017512122790167688",
+        "weightedPercentage": "0.02135116474799426"
+      }
+    },
+    "0x562dB95A5547c841C3784F5EE0c1d29d12f89Fc3": {
+      "allocation": "10",
+      "allocationPerc": "0.0046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x562dB95A5547c841C3784F5EE0c1d29d12f89Fc3",
+          "percentage": "0.021850883975237205",
+          "totalSIR": "699497174953296000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x562dB95A5547c841C3784F5EE0c1d29d12f89Fc3",
+          "percentage": "0.017446687346347578",
+          "totalSIR": "343696293800352000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.021850883975237205",
+        "hyperEVMPercentage": "0.017446687346347578",
+        "weightedPercentage": "0.021271384418804359"
+      }
+    },
+    "0x64E8f7C2B4fd33f5E8470F3C6Df04974F90fc2cA": {
+      "allocation": "10",
+      "allocationPerc": "0.0046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x64E8f7C2B4fd33f5E8470F3C6Df04974F90fc2cA",
+          "percentage": "0.020989236103622778",
+          "totalSIR": "671913839986992000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x64E8f7C2B4fd33f5E8470F3C6Df04974F90fc2cA",
+          "percentage": "0.016758710554197485",
+          "totalSIR": "330143286917808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.020989236103622778",
+        "hyperEVMPercentage": "0.016758710554197485",
+        "weightedPercentage": "0.020432588005014186"
+      }
+    },
+    "0x07bfeB5488ad97aA3920cf241E59d2A817054eA3": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x07bfeB5488ad97aA3920cf241E59d2A817054eA3",
+          "percentage": "0.020016365218441935",
+          "totalSIR": "640769999923152000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x07bfeB5488ad97aA3920cf241E59d2A817054eA3",
+          "percentage": "0.015981928519950269",
+          "totalSIR": "314840834311104000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.020016365218441935",
+        "hyperEVMPercentage": "0.015981928519950269",
+        "weightedPercentage": "0.019485518284429873"
+      }
+    },
+    "0xC3632CD03BEd246719965bB74279af79bE4bd813": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xC3632CD03BEd246719965bB74279af79bE4bd813",
+          "percentage": "0.020016365218441935",
+          "totalSIR": "640769999923152000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xC3632CD03BEd246719965bB74279af79bE4bd813",
+          "percentage": "0.015981928519950269",
+          "totalSIR": "314840834311104000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.020016365218441935",
+        "hyperEVMPercentage": "0.015981928519950269",
+        "weightedPercentage": "0.019485518284429873"
+      }
+    },
+    "0x940A7c15C8c3b8183DF903788e62b26339640256": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x940A7c15C8c3b8183DF903788e62b26339640256",
+          "percentage": "0.019633410608835523",
+          "totalSIR": "628510739938128000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x940A7c15C8c3b8183DF903788e62b26339640256",
+          "percentage": "0.015676161056238841",
+          "totalSIR": "308817275686128000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.019633410608835523",
+        "hyperEVMPercentage": "0.015676161056238841",
+        "weightedPercentage": "0.019112719878230696"
+      }
+    },
+    "0x9052B4031CBf0A2E297566B26311Aa50Cfc67532": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x9052B4031CBf0A2E297566B26311Aa50Cfc67532",
+          "percentage": "0.019174967163238694",
+          "totalSIR": "613834908267690715"
+        },
+        "hyperevm": {
+          "originalAddress": "0x9052B4031CBf0A2E297566B26311Aa50Cfc67532",
+          "percentage": "0.015310120056177371",
+          "totalSIR": "301606340303232000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.019174967163238694",
+        "hyperEVMPercentage": "0.015310120056177371",
+        "weightedPercentage": "0.018666434649151677"
+      }
+    },
+    "0xa330fC3D0B11E7B1C729406E2Cb1A72eB7764E88": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa330fC3D0B11E7B1C729406E2Cb1A72eB7764E88",
+          "percentage": "0.021314318911902013",
+          "totalSIR": "682320490183611343"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.021314318911902013",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.018509803265599116"
+      }
+    },
+    "0x0C0aB132F5a8d0988e88997cb2604F494052BDEF": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0C0aB132F5a8d0988e88997cb2604F494052BDEF",
+          "percentage": "0.01888336341373599",
+          "totalSIR": "604499999931072000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x0C0aB132F5a8d0988e88997cb2604F494052BDEF",
+          "percentage": "0.015077291054200922",
+          "totalSIR": "297019654964064000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.01888336341373599",
+        "hyperEVMPercentage": "0.015077291054200922",
+        "weightedPercentage": "0.018382564419060323"
+      }
+    },
+    "0xd5f20543784F105F93ec06e918ae2D5e195B4438": {
+      "allocation": "9",
+      "allocationPerc": "0.0041%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xd5f20543784F105F93ec06e918ae2D5e195B4438",
+          "percentage": "0.01888336341373599",
+          "totalSIR": "604499999931072000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xd5f20543784F105F93ec06e918ae2D5e195B4438",
+          "percentage": "0.015077291054200922",
+          "totalSIR": "297019654964064000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.01888336341373599",
+        "hyperEVMPercentage": "0.015077291054200922",
+        "weightedPercentage": "0.018382564419060323"
+      }
+    },
+    "0xfAB22550fcD520A7eCED27414CD74Bc70a6ac1a9": {
+      "allocation": "8",
+      "allocationPerc": "0.0037%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xfAB22550fcD520A7eCED27414CD74Bc70a6ac1a9",
+          "percentage": "0.018602098213808401",
+          "totalSIR": "595496052402679754"
+        },
+        "hyperevm": {
+          "originalAddress": "0xfAB22550fcD520A7eCED27414CD74Bc70a6ac1a9",
+          "percentage": "0.01485271679826879",
+          "totalSIR": "292595586491088000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.018602098213808401",
+        "hyperEVMPercentage": "0.01485271679826879",
+        "weightedPercentage": "0.018108758553868978"
+      }
+    },
+    "0x608a7a10EC8AE5cA837b4B265808bfd172047907": {
+      "allocation": "8",
+      "allocationPerc": "0.0037%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x608a7a10EC8AE5cA837b4B265808bfd172047907",
+          "percentage": "0.017754019102533637",
+          "totalSIR": "568347084738676634"
+        },
+        "hyperevm": {
+          "originalAddress": "0x608a7a10EC8AE5cA837b4B265808bfd172047907",
+          "percentage": "0.014175573892960068",
+          "totalSIR": "279256005038880000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.017754019102533637",
+        "hyperEVMPercentage": "0.014175573892960068",
+        "weightedPercentage": "0.017283171048642377"
+      }
+    },
+    "0x8f3093416640d0e4Ef12cD9e9be9115D6dFf6C6E": {
+      "allocation": "8",
+      "allocationPerc": "0.0037%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x8f3093416640d0e4Ef12cD9e9be9115D6dFf6C6E",
+          "percentage": "0.017713350217462123",
+          "totalSIR": "567045179962272000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x8f3093416640d0e4Ef12cD9e9be9115D6dFf6C6E",
+          "percentage": "0.01414310210389086",
+          "totalSIR": "278616317209632000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.017713350217462123",
+        "hyperEVMPercentage": "0.01414310210389086",
+        "weightedPercentage": "0.017243580728834325"
+      }
+    },
+    "0xE6428cA7f162f02B265087aC5D71A149fDbe19bB": {
+      "allocation": "8",
+      "allocationPerc": "0.0037%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xE6428cA7f162f02B265087aC5D71A149fDbe19bB",
+          "percentage": "0.123806997678494635",
+          "totalSIR": "2438973393854939936"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.123806997678494635",
+        "weightedPercentage": "0.016290394431380873"
+      }
+    },
+    "0xfDB3ca034f6E34F46BCA5d0399eaBaF87c17b48e": {
+      "allocation": "7",
+      "allocationPerc": "0.0032%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xfDB3ca034f6E34F46BCA5d0399eaBaF87c17b48e",
+          "percentage": "0.01816469206831044",
+          "totalSIR": "581493673211532542"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.01816469206831044",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.015774601006690645"
+      }
+    },
+    "0xF18e30936b6144b36CAC59913D43eaFC71F255ec": {
+      "allocation": "6",
+      "allocationPerc": "0.0027%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xF18e30936b6144b36CAC59913D43eaFC71F255ec",
+          "percentage": "0.106912136277261918",
+          "totalSIR": "2106147962149709939"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.106912136277261918",
+        "weightedPercentage": "0.014067386352271305"
+      }
+    },
+    "0x5340359a59b9793F92C63d32bac6a97C2bAef4f0": {
+      "allocation": "6",
+      "allocationPerc": "0.0027%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x5340359a59b9793F92C63d32bac6a97C2bAef4f0",
+          "percentage": "0.012696795891477861",
+          "totalSIR": "406453709932848000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x5340359a59b9793F92C63d32bac6a97C2bAef4f0",
+          "percentage": "0.010137668956641391",
+          "totalSIR": "199710075557808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.012696795891477861",
+        "hyperEVMPercentage": "0.010137668956641391",
+        "weightedPercentage": "0.012360068663209904"
+      }
+    },
+    "0x040b32bd66d8D56aB23052a8CF0275eE2e512427": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x040b32bd66d8D56aB23052a8CF0275eE2e512427",
+          "percentage": "0.013184597708736466",
+          "totalSIR": "422069370768179201"
+        },
+        "hyperevm": {
+          "originalAddress": "0x040b32bd66d8D56aB23052a8CF0275eE2e512427",
+          "percentage": "0.003929871044894094",
+          "totalSIR": "77417683164144000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.013184597708736466",
+        "hyperEVMPercentage": "0.003929871044894094",
+        "weightedPercentage": "0.011966870516125627"
+      }
+    },
+    "0xDf29Ee8F6D1b407808Eb0270f5b128DC28303684": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xDf29Ee8F6D1b407808Eb0270f5b128DC28303684",
+          "percentage": "0.01219173348852591",
+          "totalSIR": "390285497953855164"
+        },
+        "hyperevm": {
+          "originalAddress": "0xDf29Ee8F6D1b407808Eb0270f5b128DC28303684",
+          "percentage": "0.00973440537194191",
+          "totalSIR": "191765862611568000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.01219173348852591",
+        "hyperEVMPercentage": "0.00973440537194191",
+        "weightedPercentage": "0.011868400841606962"
+      }
+    },
+    "0x9B228B4F71B3Bc7e4b478251f218060D7B70Dc25": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x9B228B4F71B3Bc7e4b478251f218060D7B70Dc25",
+          "percentage": "0.011839113526630598",
+          "totalSIR": "378997319980944000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x9B228B4F71B3Bc7e4b478251f218060D7B70Dc25",
+          "percentage": "0.009452858399439396",
+          "totalSIR": "186219442878192000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.011839113526630598",
+        "hyperEVMPercentage": "0.009452858399439396",
+        "weightedPercentage": "0.011525132588842281"
+      }
+    },
+    "0x0A2C439F7f702E29262a11DA97E178C202d5ce6a": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x0A2C439F7f702E29262a11DA97E178C202d5ce6a",
+          "percentage": "0.013024184425317418",
+          "totalSIR": "416934171720682175"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.013024184425317418",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.011310475948301968"
+      }
+    },
+    "0x95aa6CF80aa61c3433215c7b8330C065eD29CE97": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x95aa6CF80aa61c3433215c7b8330C065eD29CE97",
+          "percentage": "0.009371396236173281",
+          "totalSIR": "300000000000000000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x95aa6CF80aa61c3433215c7b8330C065eD29CE97",
+          "percentage": "0.02073797828957846",
+          "totalSIR": "408534075125294104"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.009371396236173281",
+        "hyperEVMPercentage": "0.02073797828957846",
+        "weightedPercentage": "0.01086699913793712"
+      }
+    },
+    "0x1ccD2496090C53687572EDc2b62c3b58B6799BBD": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1ccD2496090C53687572EDc2b62c3b58B6799BBD",
+          "percentage": "0.010987309953191723",
+          "totalSIR": "351729123696031588"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1ccD2496090C53687572EDc2b62c3b58B6799BBD",
+          "percentage": "0.008772741723559885",
+          "totalSIR": "172821278733264000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.010987309953191723",
+        "hyperEVMPercentage": "0.008772741723559885",
+        "weightedPercentage": "0.010695919396661218"
+      }
+    },
+    "0xbC769E783796BaB3d614683d1F2f5E1446B3724D": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xbC769E783796BaB3d614683d1F2f5E1446B3724D",
+          "percentage": "0.010530296493806667",
+          "totalSIR": "337099069181177156"
+        },
+        "hyperevm": {
+          "originalAddress": "0xbC769E783796BaB3d614683d1F2f5E1446B3724D",
+          "percentage": "0.008407842480621242",
+          "totalSIR": "165632835740112000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.010530296493806667",
+        "hyperEVMPercentage": "0.008407842480621242",
+        "weightedPercentage": "0.010251026228913847"
+      }
+    },
+    "0x6Ebb68EdA17b6df17468F9A018B1cA0773747fA5": {
+      "allocation": "5",
+      "allocationPerc": "0.0023%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x6Ebb68EdA17b6df17468F9A018B1cA0773747fA5",
+          "percentage": "0.077329227376932997",
+          "totalSIR": "1523370501475776000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.077329227376932997",
+        "weightedPercentage": "0.010174898339070131"
+      }
+    },
+    "0xC814FF20b94A6B2f18e5bcAd2B231222f43795d9": {
+      "allocation": "4",
+      "allocationPerc": "0.0018%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xC814FF20b94A6B2f18e5bcAd2B231222f43795d9",
+          "percentage": "0.067420474367329885",
+          "totalSIR": "1328170024847952000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.067420474367329885",
+        "weightedPercentage": "0.008871115048332879"
+      }
+    },
+    "0x307E2701D27032E0663a704B3396163331DD6F72": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x307E2701D27032E0663a704B3396163331DD6F72",
+          "percentage": "0.008290363037852328",
+          "totalSIR": "265393634915952000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x307E2701D27032E0663a704B3396163331DD6F72",
+          "percentage": "0.006619383088275797",
+          "totalSIR": "130400539054848000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.008290363037852328",
+        "hyperEVMPercentage": "0.006619383088275797",
+        "weightedPercentage": "0.00807049725501331"
+      }
+    },
+    "0xA83212A83D6d2Bec3FFAD40Aeb2bd0860824906f": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xA83212A83D6d2Bec3FFAD40Aeb2bd0860824906f",
+          "percentage": "0.00823446828311892",
+          "totalSIR": "263604314947248000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xA83212A83D6d2Bec3FFAD40Aeb2bd0860824906f",
+          "percentage": "0.00657475430861719",
+          "totalSIR": "129521360912832000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.00823446828311892",
+        "hyperEVMPercentage": "0.00657475430861719",
+        "weightedPercentage": "0.008016084865421323"
+      }
+    },
+    "0xa9c2902484f382b6989926093d94199BF53F0172": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa9c2902484f382b6989926093d94199BF53F0172",
+          "percentage": "0.008079435871027873",
+          "totalSIR": "258641369996976000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xa9c2902484f382b6989926093d94199BF53F0172",
+          "percentage": "0.006450969751305825",
+          "totalSIR": "127082829589776000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.008079435871027873",
+        "hyperEVMPercentage": "0.006450969751305825",
+        "weightedPercentage": "0.007865164013169708"
+      }
+    },
+    "0xABD3A577073Cc10A3489B466A1d2e06202e6bb0E": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xABD3A577073Cc10A3489B466A1d2e06202e6bb0E",
+          "percentage": "0.008452478263705049",
+          "totalSIR": "270583317064711068"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.008452478263705049",
+        "hyperEVMPercentage": "0.0",
+        "weightedPercentage": "0.007340310071112279"
+      }
+    },
+    "0x947489282699D1A097d3a485F69a58914241f865": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x947489282699D1A097d3a485F69a58914241f865",
+          "percentage": "0.006653553096916573",
+          "totalSIR": "212995574914464000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x947489282699D1A097d3a485F69a58914241f865",
+          "percentage": "0.005312483499963911",
+          "totalSIR": "104654875367808000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.006653553096916573",
+        "hyperEVMPercentage": "0.005312483499963911",
+        "weightedPercentage": "0.006477096571001749"
+      }
+    },
+    "0xe0D209b7324d982BACb757F724EbE00a9792aC28": {
+      "allocation": "3",
+      "allocationPerc": "0.0014%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xe0D209b7324d982BACb757F724EbE00a9792aC28",
+          "percentage": "0.006050568378347521",
+          "totalSIR": "193692643845082333"
+        },
+        "hyperevm": {
+          "originalAddress": "0xe0D209b7324d982BACb757F724EbE00a9792aC28",
+          "percentage": "0.009033658033360613",
+          "totalSIR": "177961278487392000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.006050568378347521",
+        "hyperEVMPercentage": "0.009033658033360613",
+        "weightedPercentage": "0.006443080175059769"
+      }
+    },
+    "0xdA5571A3511b0d38269B4bB093C1Ed5a59487594": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xdA5571A3511b0d38269B4bB093C1Ed5a59487594",
+          "percentage": "0.006023613145679449",
+          "totalSIR": "192829744700000000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xdA5571A3511b0d38269B4bB093C1Ed5a59487594",
+          "percentage": "0.004809512298091461",
+          "totalSIR": "94746442062384000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.006023613145679449",
+        "hyperEVMPercentage": "0.004809512298091461",
+        "weightedPercentage": "0.005863863034154713"
+      }
+    },
+    "0xA0Ab8713b5832C63AF478F4051eeD12FBff6230c": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xA0Ab8713b5832C63AF478F4051eeD12FBff6230c",
+          "percentage": "0.005905960739058107",
+          "totalSIR": "189063419907312000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xA0Ab8713b5832C63AF478F4051eeD12FBff6230c",
+          "percentage": "0.00471557354561637",
+          "totalSIR": "92895867198000000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.005905960739058107",
+        "hyperEVMPercentage": "0.00471557354561637",
+        "weightedPercentage": "0.005749330845184194"
+      }
+    },
+    "0xd9Aa5AB0C282e6555028aF36369229fBfC58eaAc": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xd9Aa5AB0C282e6555028aF36369229fBfC58eaAc",
+          "percentage": "0.005710817281390812",
+          "totalSIR": "182816427909021025"
+        },
+        "hyperevm": {
+          "originalAddress": "0xd9Aa5AB0C282e6555028aF36369229fBfC58eaAc",
+          "percentage": "0.004559762600877904",
+          "totalSIR": "89826422370048000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.005710817281390812",
+        "hyperEVMPercentage": "0.004559762600877904",
+        "weightedPercentage": "0.005559362718165429"
+      }
+    },
+    "0xB1fE8d7274EFCaD6571F11465709a7dF0521B2A9": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xB1fE8d7274EFCaD6571F11465709a7dF0521B2A9",
+          "percentage": "0.005378548401087963",
+          "totalSIR": "172179734978880000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xB1fE8d7274EFCaD6571F11465709a7dF0521B2A9",
+          "percentage": "0.004294464811385192",
+          "totalSIR": "84600108331632000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.005378548401087963",
+        "hyperEVMPercentage": "0.004294464811385192",
+        "weightedPercentage": "0.005235905823495493"
+      }
+    },
+    "0x3168A9334C9106bCc947B4Ac0818EB1613b91e64": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x3168A9334C9106bCc947B4Ac0818EB1613b91e64",
+          "percentage": "0.001638872637175481",
+          "totalSIR": "52464091663827656"
+        },
+        "hyperevm": {
+          "originalAddress": "0x3168A9334C9106bCc947B4Ac0818EB1613b91e64",
+          "percentage": "0.023923222298989064",
+          "totalSIR": "471282752805552000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.001638872637175481",
+        "hyperEVMPercentage": "0.023923222298989064",
+        "weightedPercentage": "0.004571023908466741"
+      }
+    },
+    "0x349BE9963b502Fc7d938602890887BaCeEE17891": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x349BE9963b502Fc7d938602890887BaCeEE17891",
+          "percentage": "0.00468569811838431",
+          "totalSIR": "150000000009529081"
+        },
+        "hyperevm": {
+          "originalAddress": "0x349BE9963b502Fc7d938602890887BaCeEE17891",
+          "percentage": "0.003741263288526098",
+          "totalSIR": "73702147626720000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.00468569811838431",
+        "hyperEVMPercentage": "0.003741263288526098",
+        "weightedPercentage": "0.004561430377613492"
+      }
+    },
+    "0x1BF83156AcF506b667E59b6d1335570453ea00f9": {
+      "allocation": "2",
+      "allocationPerc": "0.00092%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1BF83156AcF506b667E59b6d1335570453ea00f9",
+          "percentage": "0.004518788864903476",
+          "totalSIR": "144656849983392000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1BF83156AcF506b667E59b6d1335570453ea00f9",
+          "percentage": "0.003607995749705385",
+          "totalSIR": "71076803441472000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.004518788864903476",
+        "hyperEVMPercentage": "0.003607995749705385",
+        "weightedPercentage": "0.004398947665535306"
+      }
+    },
+    "0x95deE61Be3F9Ae2b2Fa93a16033AD730639c5713": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x95deE61Be3F9Ae2b2Fa93a16033AD730639c5713",
+          "percentage": "0.030844124362596938",
+          "totalSIR": "607623156103671913"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.030844124362596938",
+        "weightedPercentage": "0.004058437416131176"
+      }
+    },
+    "0x5c63c6f305Be2db6c5176Ed6dFAD2733a1DD96D4": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x5c63c6f305Be2db6c5176Ed6dFAD2733a1DD96D4",
+          "percentage": "0.030685586926319497",
+          "totalSIR": "604499999931072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.030685586926319497",
+        "weightedPercentage": "0.004037577227147302"
+      }
+    },
+    "0x09a72958044f48E117235ad88AF8a75818f81384": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x09a72958044f48E117235ad88AF8a75818f81384",
+          "percentage": "0.030685586926319497",
+          "totalSIR": "604499999931072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.030685586926319497",
+        "weightedPercentage": "0.004037577227147302"
+      }
+    },
+    "0xf3e9bf5aeB81C5CbE2a3508b90E4aC7E325F84a8": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xf3e9bf5aeB81C5CbE2a3508b90E4aC7E325F84a8",
+          "percentage": "0.030685586926319497",
+          "totalSIR": "604499999931072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.030685586926319497",
+        "weightedPercentage": "0.004037577227147302"
+      }
+    },
+    "0x536ce8281C78a2531b448605dD9c9ef6E1a77876": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0x536ce8281C78a2531b448605dD9c9ef6E1a77876",
+          "percentage": "0.030685586926319497",
+          "totalSIR": "604499999931072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.030685586926319497",
+        "weightedPercentage": "0.004037577227147302"
+      }
+    },
+    "0x7A4538B44577699119Bf27c0f1F26331CD22B401": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x7A4538B44577699119Bf27c0f1F26331CD22B401",
+          "percentage": "0.003474507382543746",
+          "totalSIR": "111226992061191328"
+        },
+        "hyperevm": {
+          "originalAddress": "0x7A4538B44577699119Bf27c0f1F26331CD22B401",
+          "percentage": "0.006598478126857215",
+          "totalSIR": "129988715445072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003474507382543746",
+        "hyperEVMPercentage": "0.006598478126857215",
+        "weightedPercentage": "0.003885556164690255"
+      }
+    },
+    "0x00007ae72F868Ac963813f7DFa974a7e51E00000": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x00007ae72F868Ac963813f7DFa974a7e51E00000",
+          "percentage": "0.003827468930637623",
+          "totalSIR": "122526104995872000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x00007ae72F868Ac963813f7DFa974a7e51E00000",
+          "percentage": "0.003056016123031503",
+          "totalSIR": "60202913850000000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003827468930637623",
+        "hyperEVMPercentage": "0.003056016123031503",
+        "weightedPercentage": "0.003725961982268396"
+      }
+    },
+    "0xc276564BcB6515d3eFDAAAF57563435B37656200": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xc276564BcB6515d3eFDAAAF57563435B37656200",
+          "percentage": "0.003626549942773993",
+          "totalSIR": "116094224960064000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xc276564BcB6515d3eFDAAAF57563435B37656200",
+          "percentage": "0.002895593746028085",
+          "totalSIR": "57042624717504000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003626549942773993",
+        "hyperEVMPercentage": "0.002895593746028085",
+        "weightedPercentage": "0.003530371495833741"
+      }
+    },
+    "0x14747B8bE932B3bf759062a0fdb14E2331b1fDcd": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x14747B8bE932B3bf759062a0fdb14E2331b1fDcd",
+          "percentage": "0.001583275406273803",
+          "totalSIR": "50684296118941562"
+        },
+        "hyperevm": {
+          "originalAddress": "0x14747B8bE932B3bf759062a0fdb14E2331b1fDcd",
+          "percentage": "0.015622411796221898",
+          "totalSIR": "307758425882976000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.001583275406273803",
+        "hyperEVMPercentage": "0.015622411796221898",
+        "weightedPercentage": "0.003430530194424868"
+      }
+    },
+    "0xE0F76f608E9f060d3782d79a4dab4D49ef02E6F8": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xE0F76f608E9f060d3782d79a4dab4D49ef02E6F8",
+          "percentage": "0.003471328694775661",
+          "totalSIR": "111125234937024000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xE0F76f608E9f060d3782d79a4dab4D49ef02E6F8",
+          "percentage": "0.00277165840990671",
+          "totalSIR": "54601123081680000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003471328694775661",
+        "hyperEVMPercentage": "0.00277165840990671",
+        "weightedPercentage": "0.003379266815187641"
+      }
+    },
+    "0xa7C4baa91E13427D2bc71B28E8a9F6246C93d223": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xa7C4baa91E13427D2bc71B28E8a9F6246C93d223",
+          "percentage": "0.003345187827766287",
+          "totalSIR": "107087174956512000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xa7C4baa91E13427D2bc71B28E8a9F6246C93d223",
+          "percentage": "0.002670942107659792",
+          "totalSIR": "52617031825824000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003345187827766287",
+        "hyperEVMPercentage": "0.002670942107659792",
+        "weightedPercentage": "0.003256471285647011"
+      }
+    },
+    "0xd643cB0B2A1e5a0207A86FB98e00424a9a8FEfb0": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xd643cB0B2A1e5a0207A86FB98e00424a9a8FEfb0",
+          "percentage": "0.003040788009874011",
+          "totalSIR": "97342634968416000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xd643cB0B2A1e5a0207A86FB98e00424a9a8FEfb0",
+          "percentage": "0.002427896174842952",
+          "totalSIR": "47829074967648000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.003040788009874011",
+        "hyperEVMPercentage": "0.002427896174842952",
+        "weightedPercentage": "0.002960144347369924"
+      }
+    },
+    "0x38B8F3BAae2C65C0D4937B2D4156B8b4ab8fc21f": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x38B8F3BAae2C65C0D4937B2D4156B8b4ab8fc21f",
+          "percentage": "0.002935041175556219",
+          "totalSIR": "93957434994384000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x38B8F3BAae2C65C0D4937B2D4156B8b4ab8fc21f",
+          "percentage": "0.002343463345346677",
+          "totalSIR": "46165764907872000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002935041175556219",
+        "hyperEVMPercentage": "0.002343463345346677",
+        "weightedPercentage": "0.002857201987370752"
+      }
+    },
+    "0x50fa50Fa2032d85EB2Dda303929bF56886aA9AFB": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x50fa50Fa2032d85EB2Dda303929bF56886aA9AFB",
+          "percentage": "0.001850947279764325",
+          "totalSIR": "59253089927616000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x50fa50Fa2032d85EB2Dda303929bF56886aA9AFB",
+          "percentage": "0.008464313210317067",
+          "totalSIR": "166745297958260234"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.001850947279764325",
+        "hyperEVMPercentage": "0.008464313210317067",
+        "weightedPercentage": "0.002721127007468633"
+      }
+    },
+    "0xEE18Db6F714EA7a6e068D1491545967B9074b9cD": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "hyperevm": {
+          "originalAddress": "0xEE18Db6F714EA7a6e068D1491545967B9074b9cD",
+          "percentage": "0.020191250752228607",
+          "totalSIR": "397763650655856000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.0",
+        "hyperEVMPercentage": "0.020191250752228607",
+        "weightedPercentage": "0.002656743520030079"
+      }
+    },
+    "0xb9839FD6E4110575d01d47866dd4d1c3946bf29f": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xb9839FD6E4110575d01d47866dd4d1c3946bf29f",
+          "percentage": "0.002570214594352244",
+          "totalSIR": "82278494994096000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xb9839FD6E4110575d01d47866dd4d1c3946bf29f",
+          "percentage": "0.002052170085505524",
+          "totalSIR": "40427345239488000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002570214594352244",
+        "hyperEVMPercentage": "0.002052170085505524",
+        "weightedPercentage": "0.002502050843188201"
+      }
+    },
+    "0xeaE9870e408327733aACBa4BdC33FC14822a48Da": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xeaE9870e408327733aACBa4BdC33FC14822a48Da",
+          "percentage": "0.002514319836663473",
+          "totalSIR": "80489174930784000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xeaE9870e408327733aACBa4BdC33FC14822a48Da",
+          "percentage": "0.002007541301044432",
+          "totalSIR": "39548167002864000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002514319836663473",
+        "hyperEVMPercentage": "0.002007541301044432",
+        "weightedPercentage": "0.002447638450397809"
+      }
+    },
+    "0xe80a6A7B4FdADF0AA59F3f669a8d394D1d4dA86b": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0xe80a6A7B4FdADF0AA59F3f669a8d394D1d4dA86b",
+          "percentage": "0.002457103245355889",
+          "totalSIR": "78657539925744000"
+        },
+        "hyperevm": {
+          "originalAddress": "0xe80a6A7B4FdADF0AA59F3f669a8d394D1d4dA86b",
+          "percentage": "0.00196185710813563",
+          "totalSIR": "38648197428336000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002457103245355889",
+        "hyperEVMPercentage": "0.00196185710813563",
+        "weightedPercentage": "0.00239193927993217"
+      }
+    },
+    "0x93721d340C48A77d247aC83D915e4719283AD0dB": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x93721d340C48A77d247aC83D915e4719283AD0dB",
+          "percentage": "0.002447579643667319",
+          "totalSIR": "78352667478291319"
+        },
+        "hyperevm": {
+          "originalAddress": "0x93721d340C48A77d247aC83D915e4719283AD0dB",
+          "percentage": "0.001629209311465135",
+          "totalSIR": "32095101554784000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002447579643667319",
+        "hyperEVMPercentage": "0.001629209311465135",
+        "weightedPercentage": "0.00233989933679861"
+      }
+    },
+    "0x2c6b15f9b2dADef3198ccd476Cf525AAe9DA5752": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x2c6b15f9b2dADef3198ccd476Cf525AAe9DA5752",
+          "percentage": "0.002393277477088154",
+          "totalSIR": "76614329928240000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x2c6b15f9b2dADef3198ccd476Cf525AAe9DA5752",
+          "percentage": "0.001910895863383311",
+          "totalSIR": "37644270975072000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002393277477088154",
+        "hyperEVMPercentage": "0.001910895863383311",
+        "weightedPercentage": "0.00232980621212699"
+      }
+    },
+    "0x646b14A3a0a24038b24b4b13b66d8DFea04E801F": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x646b14A3a0a24038b24b4b13b66d8DFea04E801F",
+          "percentage": "0.002186882315886626",
+          "totalSIR": "70007144958144000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x646b14A3a0a24038b24b4b13b66d8DFea04E801F",
+          "percentage": "0.001746101073779045",
+          "totalSIR": "34397846178192000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002186882315886626",
+        "hyperEVMPercentage": "0.001746101073779045",
+        "weightedPercentage": "0.002128884784030365"
+      }
+    },
+    "0x1f9a329Cd0549a51Ef2E8b191B3D00b58Bc808A7": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x1f9a329Cd0549a51Ef2E8b191B3D00b58Bc808A7",
+          "percentage": "0.002185749315219735",
+          "totalSIR": "69970874994576000"
+        },
+        "hyperevm": {
+          "originalAddress": "0x1f9a329Cd0549a51Ef2E8b191B3D00b58Bc808A7",
+          "percentage": "0.001745196439338861",
+          "totalSIR": "34380025058448000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002185749315219735",
+        "hyperEVMPercentage": "0.001745196439338861",
+        "weightedPercentage": "0.002127781831551198"
+      }
+    },
+    "0x79Fb29852d012e00ebaB0e253400ddB189475eA2": {
+      "allocation": "1",
+      "allocationPerc": "0.00046%",
+      "type": "weighted",
+      "sources": {
+        "ethereum": {
+          "originalAddress": "0x79Fb29852d012e00ebaB0e253400ddB189475eA2",
+          "percentage": "0.002187716511238308",
+          "totalSIR": "70033849474653361"
+        },
+        "hyperevm": {
+          "originalAddress": "0x79Fb29852d012e00ebaB0e253400ddB189475eA2",
+          "percentage": "0.0016218778286992",
+          "totalSIR": "31950672792768000"
+        }
+      },
+      "percentageBreakdown": {
+        "ethereumPercentage": "0.002187716511238308",
+        "hyperEVMPercentage": "0.0016218778286992",
+        "weightedPercentage": "0.002113264053009478"
+      }
+    }
+  }
+}
